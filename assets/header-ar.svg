@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 460" width="1200" height="460" role="img" aria-label="عبدالله — أبني التطبيقات والأدوات.">
+  <rect width="1200" height="460" rx="18" fill="#050505"/>
+  <rect x="1" y="1" width="1198" height="458" rx="18" fill="none" stroke="#efedf8" stroke-opacity="0.1"/>
+
+  <g fill="#efedf8" opacity="0.09">
+    <circle cx="120" cy="330" r="1.4"/><circle cx="212" cy="392" r="1"/><circle cx="318" cy="352" r="1.2"/>
+    <circle cx="470" cy="414" r="1"/><circle cx="602" cy="352" r="1.3"/><circle cx="688" cy="404" r="1"/>
+    <circle cx="760" cy="300" r="1.1"/><circle cx="880" cy="420" r="1"/><circle cx="1040" cy="352" r="1.2"/>
+    <circle cx="1122" cy="410" r="1"/><circle cx="976" cy="410" r="1.1"/><circle cx="640" cy="92" r="1"/>
+    <circle cx="392" cy="76" r="1.2"/><circle cx="248" cy="120" r="1"/>
+  </g>
+
+  <text x="1128" y="100" text-anchor="end" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="44" fill="#efedf8">abdullah<tspan fill="#e6e865">.</tspan></text>
+
+  <circle cx="1144" cy="146" r="4" fill="#e6e865"/>
+  <text x="1126" y="151" text-anchor="end" font-family="'Aref Ruqaa','Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="17" fill="#efedf8" fill-opacity="0.55">مهندس برمجيات · Agentic Coding · أندرويد</text>
+
+  <text x="1132" y="266" text-anchor="end" font-family="'Aref Ruqaa','Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="86" fill="#efedf8">أبني</text>
+  <text x="1132" y="376" text-anchor="end" font-family="'Aref Ruqaa','Noto Naskh Arabic','Segoe UI',Tahoma,serif" font-size="86" fill="#e6e865">التطبيقات والأدوات.</text>
+  <path d="M1128 398C1004 388 870 406 742 394S582 402 508 392" fill="none" stroke="#e6e865" stroke-width="3" stroke-linecap="round" opacity="0.75"/>
+
+  <text x="64" y="152" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="22" fill="#efedf8" fill-opacity="0.62" transform="rotate(1.5 64 152)">f(x) = 2⁻ˣ + 1</text>
+  <text x="64" y="206" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="22" fill="#3383e6" transform="rotate(-3 64 208)">sin²θ + cos²θ = 1</text>
+  <text x="64" y="264" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="22" fill="#ff9f0a" transform="rotate(2 64 266)">∫ x dx = x²⁄2 + c</text>
+  <text x="64" y="322" font-family="'Comic Sans MS','Segoe Print',cursive" font-size="22" fill="#ffd60a" transform="rotate(-2 64 324)">λx − γy + z² = 1</text>
+
+  <g stroke="#e6e865" stroke-opacity="0.45" fill="none" stroke-width="1.4">
+    <circle cx="104" cy="392" r="38"/>
+    <path d="M104 354v76M66 392h76"/>
+  </g>
+  <g stroke="#efedf8" stroke-opacity="0.5" fill="none" stroke-width="1.6" stroke-linecap="round">
+    <path d="M176 428h124M238 428v-76"/>
+    <path d="M244 428c14-48 28-48 42 0s24 40 40-14" stroke="#3383e6" stroke-opacity="0.8"/>
+  </g>
+
+  <text x="1128" y="428" text-anchor="end" font-family="ui-monospace,SFMono-Regular,Menlo,monospace" font-size="12" letter-spacing="3.2" fill="#efedf8" fill-opacity="0.32">SHIP IT · USE IT · FIX WHAT BREAKS · SHIP AGAIN</text>
+</svg>
