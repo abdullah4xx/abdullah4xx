@@ -4,9 +4,9 @@
 
 <p align="center"><b>عبدالله</b></p>
 
-I'm Abdullah. Egyptian, eighteen. Agentic Coding and full-stack: I build with agents, the tooling that lets them act on a real machine, and the services behind what I ship. Android apps are the part that belongs on a phone.
+Abdullah. Software engineer. Agentic Coding and full-stack: I build software through agents, the tooling that lets those agents act on a real machine, and the services behind everything I ship. Android apps are where the product meets the device.
 
-Most of what I make starts as something I wanted to use myself: an agent that can actually drive a desktop, a task list that doesn't nag, a counter that sits quietly on the home screen. Small, sharp tools that open fast, work offline, and never ask you to sign up for anything. Computer science is where I'm heading.
+One method: ship it, use it until it shows me what's wrong, fix that. Improvement by use, not by rewrite. Computer science is what I'm working toward.
 
 <p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
@@ -14,27 +14,25 @@ Most of what I make starts as something I wanted to use myself: an agent that ca
 
 ### computer-use-mcp · a desktop an agent can actually drive
 
-A local MCP server that gives an agent full control of a Hyprland/Wayland desktop: 102 tools for input, screens, windows and workspaces, clipboard, media, files, captures and recordings, with a rotating audit log of everything it did. The mouse paths and the typing look human instead of teleporting, and grouped tools plus operator sequences cut the round trips without loosening what gets audited.
+A local MCP server that gives an agent full control of a Hyprland/Wayland desktop: 102 tools for input, windows, clipboard, media, files and recordings, with a rotating audit log of everything it did. The mouse paths and typing look human instead of teleporting.
 
 [Repo](https://github.com/abdullah4xx/computer-use-mcp)
 
 ### GlassTodo · a quiet task list, and the stack behind it
 
-The app is Kotlin and Jetpack Compose: one list, a home-screen widget, no account anywhere. A task goes in on one line at the top of today, it can repeat, carry a time, last a whole day or span to a last day you pick, it reminds you once instead of nagging, and finishing something dissolves the card into dust.
-
-Behind it is a Cloudflare Worker with a D1 database serving the same tasks as an API and a web app, with tombstone deletes so a delete travels between devices. The releases run themselves: a tag builds, signs and publishes the APK, and a second workflow boots an emulator, takes the screenshots in the repo and records a clip, so the pictures can't drift from the app. The app then updates itself from its own releases, checking the signature against the installed one before it hands anything to the installer.
+A task list for Android in Kotlin and Compose: one list, a home-screen widget, no account anywhere. Behind it a Cloudflare Worker and D1 database serve the same tasks to a web app, and each release builds, signs and publishes itself.
 
 [Repo](https://github.com/abdullah4xx/GlassTodo) · [Latest release](https://github.com/abdullah4xx/GlassTodo/releases/latest) · [Page](https://abdullah4xx.github.io/GlassTodo/)
 
 ### Wird · a tasbih counter for the home screen
 
-Five dhikr and your own, one tap per count, straight from the widget. Every tap is written down with the moment it happened, and the counts are read back out of that log, so the widget and the app can both count and neither loses the other's work. The app screen is where I test the glass: the counter on a real surface over a launcher at true size, so it has a wallpaper behind it instead of a flat grey box.
+A counter for the home screen: five dhikr and your own, one tap per count straight from the widget. Every tap is written down with its moment, so the widget and the app count from the same record.
 
 [Repo](https://github.com/abdullah4xx/Wird)
 
 ### glass-ui · an index of Android glass libraries
 
-Eight liquid-glass and blur libraries, forked under my account and compared in one table: what each one actually is, the API level where it stops being full quality, latest release, stars, last commit. I didn't write them. I forked them, built with them, and wrote down where they differ, because that list didn't exist when I needed it.
+Eight liquid-glass and blur libraries, forked under my account and compared in one table: what each one is, the API level where it stops being full quality, release, stars, last commit. I didn't write them; I forked them, built with them and wrote down where they differ.
 
 [Repo](https://github.com/abdullah4xx/glass-ui)
 
@@ -50,7 +48,7 @@ Kotlin and Compose for Android. TypeScript and JavaScript for agent tooling, MCP
 
 <p align="center"><img src="assets/loop.svg" width="100%" alt="Idea, code, bug, fix, ship"></p>
 
-I ship it, then use it until it annoys me, then fix that. It is why GlassTodo is on 1.7.0 instead of a rewrite.
+The loop, drawn: idea, code, bug, fix, ship.
 
 ## Continuity
 
