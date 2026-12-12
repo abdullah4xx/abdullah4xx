@@ -6,7 +6,7 @@ Most of what I make starts as something I wanted on my own phone: a task list th
 
 Computer science is where I'm heading.
 
----
+<p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
 ## What I'm building
 
@@ -30,7 +30,7 @@ Eight liquid-glass and blur libraries, forked under my account and compared in o
 
 [Repo](https://github.com/abdullah4xx/glass-ui)
 
----
+<p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
 ## Toolbox
 
@@ -52,7 +52,7 @@ I ship it, then use it until it annoys me, then fix that. It is why GlassTodo is
 
 Neither of these is a screenshot. The card is drawn by a workflow in this repo: it reads my contribution calendar every night and redraws it in the same palette as the rest of the page. The snake is the usual contribution snake, also built here.
 
----
+<p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
 <p align="center">
 <a href="https://instagram.com/abdullah_4_s">Instagram</a> ·

@@ -35,14 +35,16 @@ query($login: String!) {
 }
 """
 
-# Same accents as assets/header.svg
-BLACK = "#000000"
-WHITE = "#ffffff"
-YELLOW = "#ffd60a"
-BLUE = "#4dabf7"
-ORANGE = "#ff9f0a"
-GREY = "#8e8e93"
-EMPTY = "#15181c"
+# Pulled from the GitHub avatar (a chalkboard): board #020202, chalk #efedf8,
+# red #a12122, blue #376aa9, yellow #e6e876. The accents keep those hues and are
+# lifted just enough to read as chalk on a black plate.
+BLACK = "#050505"
+WHITE = "#efedf8"
+RED = "#e61415"
+BLUE = "#3383e6"
+YELLOW = "#e6e865"
+GREY = "#8b8b95"
+EMPTY = "#141416"
 FONT = "'Comic Sans MS','Segoe Print',cursive"
 
 
@@ -130,9 +132,9 @@ def build(days, total):
                 )
 
     stats = [
-        (200, current, YELLOW, "current streak"),
+        (200, current, RED, "current streak"),
         (400, longest, BLUE, "longest streak"),
-        (600, total, ORANGE, "contributions"),
+        (600, total, YELLOW, "contributions"),
     ]
     stat_svg = []
     for x, value, colour, label in stats:

@@ -3,6 +3,8 @@ name: streak
 on:
   schedule: [{cron: "23 3 * * *"}]
   workflow_dispatch:
+  push:
+    paths: ["scripts/streak_card.py", ".github/workflows/streak.yml"]
 
 permissions:
   contents: write
