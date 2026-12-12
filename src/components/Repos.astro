@@ -11,7 +11,11 @@ const { content: c } = Astro.props;
 const LIMIT = 9;
 const repos = snapshot.repos.slice(0, LIMIT);
 
-const dateFormat = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric' });
+const isArabic = Astro.url.pathname.includes('/ar');
+const dateFormat = new Intl.DateTimeFormat(isArabic ? 'ar-EG-u-nu-latn' : 'en-GB', {
+  month: 'short',
+  year: 'numeric',
+});
 const formatDate = (iso: string): string => {
   const date = new Date(iso);
   return Number.isNaN(date.getTime()) ? '' : dateFormat.format(date);
