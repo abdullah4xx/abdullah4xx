@@ -6,9 +6,10 @@
   "description": "Chalkboard portfolio for Abdullah — Astro + TypeScript, bilingual EN/AR.",
   "scripts": {
     "dev": "astro dev",
-    "build": "astro build && node scripts/relativize.mjs",
+    "build": "node scripts/sync-projects.mjs && astro build && node scripts/relativize.mjs",
     "preview": "astro preview",
-    "typecheck": "tsc -p tsconfig.check.json"
+    "typecheck": "tsc -p tsconfig.check.json",
+    "sync": "node scripts/sync-projects.mjs"
   },
   "dependencies": {
     "astro": "^5.18.2"

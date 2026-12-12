@@ -2,6 +2,7 @@
 import type { Content } from '../data/content';
 import SectionHead from './SectionHead.astro';
 import Doodle from './Doodle.astro';
+import Repos from './Repos.astro';
 
 interface Props {
   content: Content;
@@ -56,5 +57,7 @@ const accentVar = {
         ))
       }
     </div>
+
+    <Repos content={c} />
   </div>
 </section>

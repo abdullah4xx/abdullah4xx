@@ -1,0 +1,85 @@
+---
+import type { Content } from '../data/content';
+import snapshot from '../data/github-projects.json';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+
+const LIMIT = 9;
+const repos = snapshot.repos.slice(0, LIMIT);
+
+const dateFormat = new Intl.DateTimeFormat('en-GB', { month: 'short', year: 'numeric' });
+const formatDate = (iso: string): string => {
+  const date = new Date(iso);
+  return Number.isNaN(date.getTime()) ? '' : dateFormat.format(date);
+};
+
+const languageColor: Record<string, string> = {
+  Kotlin: 'var(--orange)',
+  TypeScript: 'var(--blue)',
+  JavaScript: 'var(--lime)',
+  Python: 'var(--lime)',
+  Java: 'var(--orange)',
+  Dart: 'var(--blue)',
+  Go: 'var(--blue)',
+  Rust: 'var(--orange)',
+  Shell: 'var(--chalk)',
+};
+---
+
+<div class="repos" id="repos">
+  <header class="repos-head" data-reveal>
+    <p class="kicker">
+      <span class="kicker-num" aria-hidden="true">↳</span><span>{c.repos.kicker}</span>
+    </p>
+    <h3 class="repos-title">{c.repos.title}</h3>
+    <p class="repos-note">{c.repos.note}</p>
+  </header>
+
+  <ul class="repo-list">
+    {
+      repos.map((repo, i) => (
+        <li class="repo-row" data-reveal style={`--d:${Math.min(i * 35, 240)}`}>
+          <a href={repo.url} target="_blank" rel="noopener">
+            <span class="repo-main">
+              <span class="repo-name" dir="ltr">
+                {repo.name}
+              </span>
+              {repo.description && (
+                <span class="repo-desc" dir="auto">
+                  {repo.description}
+                </span>
+              )}
+            </span>
+            <span class="repo-side">
+              {repo.language && (
+                <span class="repo-lang">
+                  <i
+                    style={`background:${languageColor[repo.language] ?? 'var(--chalk-mute)'}`}
+                    aria-hidden="true"
+                  />
+                  {repo.language}
+                </span>
+              )}
+              <span class="repo-date">{formatDate(repo.pushedAt)}</span>
+              <span class="arr" aria-hidden="true">
+                ↗
+              </span>
+            </span>
+          </a>
+        </li>
+      ))
+    }
+  </ul>
+
+  <p class="repos-foot" data-reveal>
+    <span class="repos-total">{snapshot.total}</span>
+    <span>{c.repos.countNoun}</span>
+    <a class="repos-all" href="https://github.com/abdullah4xx?tab=repositories" target="_blank" rel="noopener">
+      <span>{c.repos.all}</span><span class="arr" aria-hidden="true">↗</span>
+    </a>
+  </p>
+</div>

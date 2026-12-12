@@ -1,0 +1,40 @@
+---
+import type { Content } from '../data/content';
+import SectionHead from './SectionHead.astro';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+---
+
+<section class="section about" id="about" aria-labelledby="about-title">
+  <div class="wrap about-grid">
+    <div class="about-copy">
+      <SectionHead head={c.about.head} titleId="about-title" />
+      <p class="about-lead" data-reveal>{c.about.lead}</p>
+      {
+        c.about.paragraphs.map((paragraph, i) => (
+          <p class="about-p" data-reveal style={`--d:${60 + i * 60}`}>
+            {paragraph}
+          </p>
+        ))
+      }
+    </div>
+
+    <aside class="about-card" data-reveal style="--d:120">
+      <p class="about-card-kicker">{c.about.cardKicker}</p>
+      <dl class="facts">
+        {
+          c.about.facts.map((fact) => (
+            <div class="fact">
+              <dt>{fact.label}</dt>
+              <dd>{fact.value}</dd>
+            </div>
+          ))
+        }
+      </dl>
+    </aside>
+  </div>
+</section>

@@ -46,6 +46,28 @@ export interface Social {
   icon: string;
 }
 
+export interface Fact {
+  label: string;
+  value: string;
+}
+
+export interface About {
+  head: SectionHead;
+  lead: string;
+  paragraphs: string[];
+  cardKicker: string;
+  facts: Fact[];
+}
+
+export interface ReposCopy {
+  kicker: string;
+  title: string;
+  note: string;
+  countNoun: string;
+  updated: string;
+  all: string;
+}
+
 interface ProjectCopy {
   summary: string;
   body: string;
@@ -214,8 +236,10 @@ export interface Content {
   };
   ticker: string[];
   tickerA11y: string;
+  about: About;
   work: SectionHead;
   projects: Project[];
+  repos: ReposCopy;
   method: SectionHead;
   steps: Step[];
   toolbox: SectionHead;
@@ -264,8 +288,8 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: 'Abdullah — I build apps and tools',
       description:
-        'Abdullah, software engineer. Agentic coding and full-stack: software built through agents, the tooling that lets them drive a real machine, and the services behind it. Android apps where the product meets the device.',
-      ogDescription: 'Software engineer. Agentic coding and full-stack. Chalkboard portfolio.',
+        'Abdullah — 18, Egyptian software engineer. Agentic coding and full-stack, Arch Linux and Hyprland, Android apps and the tooling that lets agents drive a real machine.',
+      ogDescription: '18, Egyptian, software engineer. Agentic coding, Arch Linux, Android.',
       ogImageAlt: 'A chalk drawing of Abdullah in a hoodie on a blackboard.',
     },
     a11y: {
@@ -278,6 +302,7 @@ export const content: Record<Locale, Content> = {
       arabic: 'Arabic',
     },
     nav: [
+      { label: 'About', href: '#about' },
       { label: 'Work', href: '#work' },
       { label: 'Method', href: '#method' },
       { label: 'Toolbox', href: '#toolbox' },
@@ -287,7 +312,7 @@ export const content: Record<Locale, Content> = {
       eyebrow: 'software engineer · agentic coding · android',
       titleLine1: 'I build',
       titleLine2: 'apps and tools.',
-      lead: 'Software engineer. Agentic coding and full-stack: I build software through agents, the tooling that lets those agents act on a real machine, and the services behind everything I ship. Android apps are where the product meets the device.',
+      lead: 'Software engineer, eighteen, Egyptian. I build apps and the tools around them: written through agents, running from Arch Linux, and finished down to the device.',
       method:
         "One method: ship it, use it until it shows me what's wrong, fix that. Improvement by use, not by rewrite.",
       primaryCta: { label: "See what I'm building", href: '#work' },
@@ -298,8 +323,34 @@ export const content: Record<Locale, Content> = {
     },
     ticker: ['ship it', 'use it', 'fix what breaks', 'ship again'],
     tickerA11y: 'Ship it. Use it. Fix what breaks. Ship again.',
+    about: {
+      head: { number: '00', kicker: 'about', title: 'The person behind the chalk' },
+      lead: "I'm Abdullah — eighteen, Egyptian, and a software engineer by practice rather than by certificate.",
+      paragraphs: [
+        'I came to programming out of curiosity about how everything works, and stayed because the field never runs out of things to learn. I read across languages, tools and layers, and whatever I do not know yet becomes the next thing I study. The breadth is deliberate: it is how I pick the right tool instead of the familiar one.',
+        'My way of working is agentic coding. Agents write alongside me and I direct them — the architecture, the review, the decisions that stay human. Software arrives at the device faster that way without losing the reasoning behind it.',
+        'My desktop is Arch Linux on Hyprland, tuned down to the keystroke, and half of what I build starts there — including the tooling that lets an agent drive that same desktop. Android is where the work becomes something you hold in your hand. Computer science is the road I am still walking.',
+      ],
+      cardKicker: 'at a glance',
+      facts: [
+        { label: 'now', value: 'Building agent tooling and Android apps' },
+        { label: 'age', value: '18' },
+        { label: 'from', value: 'Egypt' },
+        { label: 'system', value: 'Arch Linux · Hyprland' },
+        { label: 'workflow', value: 'Agentic coding, reviewed by hand' },
+        { label: 'learning', value: 'Everything about programming' },
+      ],
+    },
     work: { number: '01', kicker: 'work', title: "What I'm building" },
     projects: buildProjects('en'),
+    repos: {
+      kicker: 'live from github',
+      title: 'More from the workshop',
+      note: 'These entries are read from my public repositories at build time, so the list keeps itself current — no hand-edited project list.',
+      countNoun: 'public repositories',
+      updated: 'updated',
+      all: 'All repositories',
+    },
     method: { number: '02', kicker: 'method', title: 'The loop, drawn' },
     steps: [
       { title: 'idea', note: 'something worth using' },
@@ -337,8 +388,8 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: 'عبدالله — أبني التطبيقات والأدوات',
       description:
-        'عبدالله، مطوّر برمجيات. Agentic Coding وتطوير متكامل: برمجيات تُبنى عبر الوكلاء، وأدوات تتيح لهم التعامل مع بيئة تشغيل حقيقية، والخدمات التي تسند كل ما يُطلق. وتطبيقات أندرويد حيث يلتقي المنتج بالجهاز.',
-      ogDescription: 'مهندس برمجيات. Agentic Coding وتطوير متكامل. بورتفوليو على سبورة.',
+        'عبدالله — 18 عامًا، مهندس برمجيات مصري. Agentic Coding وتطوير متكامل، وArch Linux وHyprland، وتطبيقات أندرويد والأدوات التي تتيح للوكلاء تشغيل جهاز حقيقي.',
+      ogDescription: '18 عامًا، مصري، مهندس برمجيات. Agentic Coding وArch Linux وأندرويد.',
       ogImageAlt: 'رسم بالطباشير لعبدالله بسترة على سبورة.',
     },
     a11y: {
@@ -351,6 +402,7 @@ export const content: Record<Locale, Content> = {
       arabic: 'العربية',
     },
     nav: [
+      { label: 'نبذة', href: '#about' },
       { label: 'أعمالي', href: '#work' },
       { label: 'المنهج', href: '#method' },
       { label: 'الأدوات', href: '#toolbox' },
@@ -360,7 +412,7 @@ export const content: Record<Locale, Content> = {
       eyebrow: 'مهندس برمجيات · Agentic Coding · أندرويد',
       titleLine1: 'أبني',
       titleLine2: 'التطبيقات والأدوات.',
-      lead: 'عبدالله، مطوّر برمجيات. أعمل في Agentic Coding والتطوير المتكامل: أبني البرمجيات عبر الوكلاء، وأطوّر الأدوات التي تتيح لهم التعامل مع بيئة تشغيل حقيقية، وأتولى الخدمات التي تسند كل ما أُطلقه. وتطبيقات أندرويد هي حيث يلتقي المنتج بالجهاز.',
+      lead: 'مهندس برمجيات، ثمانية عشر عامًا، مصريّ. أبني التطبيقات والأدوات: أكتبها عبر الوكلاء، وأشغّلها من Arch Linux، وأكملها حتى الجهاز.',
       method:
         'أعمل بمنهج واحد: أُطلق المنتج، ثم أستخدمه حتى تكشف التجربة عيوبه، فأُصلحها. التحسين بالتجربة الفعلية، لا بإعادة الكتابة.',
       primaryCta: { label: 'شاهد ما أبنيه', href: '#work' },
@@ -370,8 +422,34 @@ export const content: Record<Locale, Content> = {
     },
     ticker: ['أطلقه', 'استخدمه', 'أصلح ما ينكسر', 'أطلقه ثانية'],
     tickerA11y: 'أطلقه. استخدمه. أصلح ما ينكسر. أطلقه من جديد.',
+    about: {
+      head: { number: '00', kicker: 'نبذة', title: 'الشخص الذي خلف الطباشير' },
+      lead: 'أنا عبدالله: ثمانية عشر عامًا، مصريّ، ومهندس برمجيات بالممارسة لا بالشهادة.',
+      paragraphs: [
+        'بدأت رحلتي مع البرمجة بفضولٍ لمعرفة كيف تعمل الأشياء من الداخل، وبقيت فيها لأن هذا المجال لا يتوقف عن منحي ما أتعلّمه. أقرأ في اللغات والأدوات والطبقات جميعًا، وما لا أعرفه بعد يصبح درسي التالي. وهذا الاتساع اختيار مقصود: به أختار الأداة الصحيحة، لا الأداة المألوفة.',
+        'وأعمل بـ Agentic Coding: الوكلاء تكتب بجانبي وأنا أوجّهها — المعمارية والمراجعة والقرارات التي تبقى بشرية. بهذه الطريقة تصل البرمجيات إلى الجهاز أسرع، من دون أن تفقد منطقها.',
+        'سطح مكتبي هو Arch Linux على Hyprland، مضبوط حتى الضغطة الواحدة، ومنه يبدأ نصف ما أبنيه — ومنه أيضًا الأدوات التي تتيح للوكيل تشغيل السطح نفسه. أما أندرويد فهو حيث يصبح العمل شيئًا تحمله بيدك، وعلوم الحاسوب هي الطريق التي ما زلت أسلكها.',
+      ],
+      cardKicker: 'لمحة سريعة',
+      facts: [
+        { label: 'الآن', value: 'أبني أدوات الوكلاء وتطبيقات أندرويد' },
+        { label: 'العمر', value: '18 عامًا' },
+        { label: 'من', value: 'مصر' },
+        { label: 'النظام', value: 'Arch Linux · Hyprland' },
+        { label: 'الأسلوب', value: 'Agentic Coding بمراجعة يدوية' },
+        { label: 'أتعلّم', value: 'كل ما يخص البرمجة' },
+      ],
+    },
     work: { number: '01', kicker: 'أعمالي', title: 'ما أبنيه الآن' },
     projects: buildProjects('ar'),
+    repos: {
+      kicker: 'مباشرة من github',
+      title: 'بقية الأعمال',
+      note: 'تُقرأ هذه القائمة من مستودعاتي العامة وقت البناء، فتبقى محدّثة تلقائيًا، بلا قائمة مشاريع مكتوبة يدويًا.',
+      countNoun: 'مستودعًا عامًا',
+      updated: 'آخر تحديث',
+      all: 'كل المستودعات',
+    },
     method: { number: '02', kicker: 'المنهج', title: 'الحلقة مرسومة' },
     steps: [
       { title: 'فكرة', note: 'شيء يستحق الاستخدام' },
