@@ -2,7 +2,7 @@
 
 <p align="center"><b>عبدالله</b></p>
 
-I'm Abdullah. Egyptian, eighteen. I build with code: agents and the tools they need to act on a real machine, the full stack behind the things I ship, and Android apps when the thing belongs on a phone.
+I'm Abdullah. Egyptian, eighteen. Agentic Coding and full-stack: I build with agents, the tooling that lets them act on a real machine, and the services behind what I ship. Android apps are the part that belongs on a phone.
 
 Most of what I make starts as something I wanted to use myself: an agent that can actually drive a desktop, a task list that doesn't nag, a counter that sits quietly on the home screen. Small, sharp tools that open fast, work offline, and never ask you to sign up for anything. Computer science is where I'm heading.
 
@@ -42,7 +42,7 @@ Eight liquid-glass and blur libraries, forked under my account and compared in o
 
 <p align="center"><img src="assets/orbit.svg" width="100%" alt="Kotlin, Python, TypeScript, JavaScript, Java, Dart, Linux"></p>
 
-Kotlin and Compose for Android. TypeScript and JavaScript for agents, MCP servers and anything that has to run in a browser. Python for the small things and whatever needs automating. Java and Dart when a project asks for them. Linux is where the work happens.
+Kotlin and Compose for Android. TypeScript and JavaScript for agent tooling, MCP servers and anything that has to run in a browser. Python for the small things and whatever needs automating. Java and Dart when a project asks for them. Linux is where the work happens.
 
 ## How I work
 
