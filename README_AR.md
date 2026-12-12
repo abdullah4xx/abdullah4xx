@@ -1,4 +1,4 @@
-<p align="right"><a href="README.md"><img src="assets/lang-en.svg" height="32" alt="English"></a></p>
+<p align="right"><a href="README.md"><img src="assets/lang-en.svg" height="34" alt="English"></a></p>
 
 <p align="center"><img src="assets/header-ar.svg" width="100%" alt="عبدالله. مهندس برمجيات. أبني التطبيقات والأدوات."></p>
 

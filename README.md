@@ -1,4 +1,4 @@
-<p align="right"><a href="README_AR.md"><img src="assets/lang-ar.svg" height="32" alt="العربية"></a></p>
+<p align="right"><a href="README_AR.md"><img src="assets/lang-ar.svg" height="34" alt="العربية"></a></p>
 
 <p align="center"><img src="assets/header.svg" width="100%" alt="abdullah. Software engineer. I build apps and tools."></p>
 
