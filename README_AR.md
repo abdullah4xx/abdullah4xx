@@ -1,4 +1,4 @@
-<p align="right"><a href="README.md"><img src="https://img.shields.io/badge/English-English-blue" alt="English"></a></p>
+<p align="right"><a href="README.md"><img src="assets/lang-en.svg" height="32" alt="English"></a></p>
 
 <p align="center"><img src="assets/header.svg" width="100%" alt="عبدالله: أبني التطبيقات والأدوات ثم أُحسّنها"></p>
 
