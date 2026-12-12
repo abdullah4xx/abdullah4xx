@@ -1,0 +1,39 @@
+---
+import type { Content } from '../data/content';
+import { base } from '../lib/paths';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+
+---
+
+<section class="contact" id="contact" aria-labelledby="contact-title">
+  <div class="wrap">
+    <p class="kicker" data-reveal>
+      <span class="kicker-num">{c.contact.head.number}</span><span>{c.contact.head.kicker}</span>
+    </p>
+    <h2 class="contact-title" id="contact-title" data-reveal>
+      <span>{c.contact.titleLead}</span> <span class="accent">{c.contact.titleAccent}</span>
+    </h2>
+    <a class="mail" href={`mailto:${c.contact.email}`} data-reveal>
+      {c.contact.email} <span aria-hidden="true">↗</span>
+    </a>
+    <div class="socials" data-reveal>
+      {
+        c.socials.map((social) => (
+          <a href={social.href} aria-label={social.name}>
+            <img
+              src={`${base}assets/${social.icon}`}
+              width="100"
+              height="32"
+              alt={social.name}
+            />
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</section>

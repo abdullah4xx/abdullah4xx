@@ -1,0 +1,23 @@
+---
+import Base from '../layouts/Base.astro';
+import Hero from '../components/Hero.astro';
+import Ticker from '../components/Ticker.astro';
+import Work from '../components/Work.astro';
+import Method from '../components/Method.astro';
+import Toolbox from '../components/Toolbox.astro';
+import Continuity from '../components/Continuity.astro';
+import Contact from '../components/Contact.astro';
+import { getContent } from '../data/content';
+
+const c = getContent('en');
+---
+
+<Base content={c}>
+  <Hero content={c} />
+  <Ticker words={c.ticker} a11y={c.tickerA11y} />
+  <Work content={c} />
+  <Method content={c} />
+  <Toolbox content={c} />
+  <Continuity content={c} />
+  <Contact content={c} />
+</Base>

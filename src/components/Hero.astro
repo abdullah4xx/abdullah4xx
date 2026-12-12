@@ -1,0 +1,107 @@
+---
+import type { Content } from '../data/content';
+import { base } from '../lib/paths';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+
+const glyphs = [
+  { cls: 'g1', char: '∑', x: -4, y: 16, rot: -8, dur: '9s', delay: '-2s' },
+  { cls: 'g2', char: '∫', x: 88, y: 8, rot: 10, dur: '11s', delay: '-5s' },
+  { cls: 'g3', char: 'π', x: 2, y: 72, rot: 6, dur: '8s', delay: '-1s' },
+  { cls: 'g4', char: 'λ', x: 86, y: 66, rot: -12, dur: '10s', delay: '-4s' },
+  { cls: 'g5', char: '∞', x: 16, y: -2, rot: 4, dur: '12s', delay: '-6s' },
+  { cls: 'g6', char: '√', x: 76, y: 92, rot: -6, dur: '9.5s', delay: '-3s' },
+  { cls: 'g7', char: 'θ', x: 92, y: 40, rot: 14, dur: '10.5s', delay: '-7s' },
+];
+---
+
+<section class="hero" aria-labelledby="hero-title">
+  <div class="wrap hero-grid">
+    <div class="hero-copy">
+      <p class="eyebrow" data-enter style="--d:0">
+        <span class="pulse" aria-hidden="true"></span>
+        <span>{c.hero.eyebrow}</span>
+      </p>
+      <h1 class="hero-title" id="hero-title" data-enter style="--d:90">
+        <span class="line">{c.hero.titleLine1}</span>
+        <span class="line accent-wrap">
+          <span class="line accent">{c.hero.titleLine2}</span>
+          <svg
+            class="title-underline"
+            viewBox="0 0 600 22"
+            preserveAspectRatio="none"
+            aria-hidden="true"
+          >
+            <path
+              d="M4 13C110 5 210 18 320 11S520 15 596 7"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2.2"
+              stroke-linecap="round"
+              pathLength="1"></path>
+          </svg>
+        </span>
+      </h1>
+      <p class="hero-lead" data-enter style="--d:180">{c.hero.lead}</p>
+      <p class="hero-method" data-enter style="--d:260">{c.hero.method}</p>
+      <div class="hero-cta" data-enter style="--d:340">
+        <a class="btn btn-solid" href={c.hero.primaryCta.href}>
+          <span>{c.hero.primaryCta.label}</span><span aria-hidden="true">↓</span>
+        </a>
+        <a class="btn btn-ghost" href={c.hero.secondaryCta.href}>
+          <span>{c.hero.secondaryCta.label}</span><span aria-hidden="true">↗</span>
+        </a>
+      </div>
+    </div>
+
+    <div class="hero-visual" data-enter style="--d:200">
+      {
+        glyphs.map((g) => (
+          <span
+            class:list={['glyph', g.cls]}
+            style={`--x:${g.x}%;--y:${g.y}%;--rot:${g.rot}deg;--dur:${g.dur};--delay:${g.delay}`}
+            aria-hidden="true"
+          >
+            {g.char}
+          </span>
+        ))
+      }
+
+      <figure class="portrait">
+        <div class="halo" aria-hidden="true"></div>
+        <svg class="ring" viewBox="0 0 460 500" aria-hidden="true">
+          <path
+            d="M232 26C356 24 436 118 434 254C432 392 352 476 228 477C106 478 26 386 28 250C30 116 110 28 234 26C300 25 356 46 396 84"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.6"
+            stroke-linecap="round"
+            pathLength="1"
+            transform="rotate(2 230 250)"></path>
+        </svg>
+        <img
+          src={`${base}assets/portrait.jpg`}
+          width="736"
+          height="736"
+          fetchpriority="high"
+          alt={c.hero.portraitAlt}
+        />
+      </figure>
+    </div>
+  </div>
+  <a class="scroll-hint" href="#work" aria-hidden="true">
+    <span>{c.hero.scrollHint}</span>
+    <svg viewBox="0 0 12 24"
+      ><path
+        d="M6 2v18M2 15l4 5 4-5"
+        fill="none"
+        stroke="currentColor"
+        stroke-width="1.5"
+        stroke-linecap="round"></path></svg
+    >
+  </a>
+</section>

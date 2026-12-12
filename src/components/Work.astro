@@ -1,0 +1,60 @@
+---
+import type { Content } from '../data/content';
+import SectionHead from './SectionHead.astro';
+import Doodle from './Doodle.astro';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+const accentVar = {
+  lime: 'var(--lime)',
+  blue: 'var(--blue)',
+  orange: 'var(--orange)',
+  chalk: 'var(--chalk)',
+} as const;
+---
+
+<section class="section" id="work" aria-labelledby="work-title">
+  <div class="wrap">
+    <SectionHead head={c.work} titleId="work-title" />
+
+    <div class="cards">
+      {
+        c.projects.map((project, i) => (
+          <article
+            class:list={['card', `card-${'abcd'[i]}`]}
+            style={`--accent:${accentVar[project.accent]}`}
+            data-reveal
+          >
+            <div class="card-head">
+              <span class="card-idx" aria-hidden="true">
+                {project.index}
+              </span>
+              <Doodle name={project.doodle} />
+            </div>
+            <h3 class="card-title">{project.title}</h3>
+            <p class="card-sub">{project.summary}</p>
+            <p class="card-body">{project.body}</p>
+            <ul class="tags">
+              {project.tags.map((tag) => (
+                <li>{tag}</li>
+              ))}
+            </ul>
+            <div class="card-links">
+              {project.links.map((link) => (
+                <a href={link.href} target="_blank" rel="noopener">
+                  <span>{link.label}</span>
+                  <span class="arr" aria-hidden="true">
+                    ↗
+                  </span>
+                </a>
+              ))}
+            </div>
+          </article>
+        ))
+      }
+    </div>
+  </div>
+</section>

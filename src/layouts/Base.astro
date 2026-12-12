@@ -1,0 +1,90 @@
+---
+import type { Content } from '../data/content';
+import { base } from '../lib/paths';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import '../styles/global.css';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+
+const origin = Astro.site ?? new URL('https://abdullah4xx.github.io');
+const canonical = new URL(Astro.url.pathname, origin);
+const enUrl = new URL(base, origin);
+const arUrl = new URL(`${base}ar/`, origin);
+const ogImage = new URL(`${base}assets/portrait.jpg`, origin);
+const arPath = 'ar/';
+const isEnglish = c.locale === 'en';
+---
+
+<!doctype html>
+<html lang={c.locale} dir={c.dir}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{c.meta.title}</title>
+    <meta name="description" content={c.meta.description} />
+    <meta name="theme-color" content="#050505" />
+    <link rel="canonical" href={canonical.href} />
+    <link rel="alternate" hreflang="en" href={enUrl.href} />
+    <link rel="alternate" hreflang="ar" href={arUrl.href} />
+    <link rel="alternate" hreflang="x-default" href={enUrl.href} />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content={c.meta.title} />
+    <meta property="og:description" content={c.meta.ogDescription} />
+    <meta property="og:image" content={ogImage.href} />
+    <meta property="og:image:alt" content={c.meta.ogImageAlt} />
+    <meta property="og:locale" content={isEnglish ? 'en_US' : 'ar_AR'} />
+    <meta name="twitter:card" content="summary_large_image" />
+
+    <link rel="icon" href={`${base}assets/favicon.svg`} type="image/svg+xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Kalam:wght@300;400;700&family=Aref+Ruqaa:wght@400;700&family=Noto+Naskh+Arabic:wght@400;600&display=swap"
+      rel="stylesheet"
+    />
+
+    <script is:inline>
+      document.documentElement.classList.add('js');
+    </script>
+
+    {
+      isEnglish && (
+        <script is:inline define:vars={{ arPath }}>
+          try {
+            var saved = localStorage.getItem('abd-lang');
+            var nav = (navigator.language || '').toLowerCase();
+            if (!saved && nav.indexOf('ar') === 0) {
+              location.replace(arPath + location.hash);
+            }
+          } catch (e) {
+            /* private mode: stay on English */
+          }
+        </script>
+      )
+    }
+  </head>
+
+  <body>
+    <a class="skip" href="#work">{c.a11y.skip}</a>
+    <div class="progress" aria-hidden="true"></div>
+    <canvas id="dust" aria-hidden="true"></canvas>
+
+    <Header content={c} />
+
+    <main id="top">
+      <slot />
+    </main>
+
+    <Footer content={c} />
+
+    <script>
+      import '../scripts/main.ts';
+    </script>
+  </body>
+</html>

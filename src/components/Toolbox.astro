@@ -1,0 +1,45 @@
+---
+import type { Content } from '../data/content';
+import SectionHead from './SectionHead.astro';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+const accentVar = {
+  lime: 'var(--lime)',
+  blue: 'var(--blue)',
+  orange: 'var(--orange)',
+  chalk: 'var(--chalk)',
+} as const;
+---
+
+<section class="section" id="toolbox" aria-labelledby="toolbox-title">
+  <div class="wrap">
+    <SectionHead head={c.toolbox} titleId="toolbox-title" />
+    <div class="toolbox-grid">
+      <p class="toolbox-copy" data-reveal>{c.toolboxCopy}</p>
+
+      <div class="orbit-wrap" data-reveal aria-label={c.a11y.tools}>
+        <div class="orbit-core" aria-hidden="true">&lt;/&gt;</div>
+        <span class="orbit-ring" aria-hidden="true"></span>
+        <span class="orbit-ring inner" aria-hidden="true"></span>
+        <ul class="orbit">
+          {
+            c.tools.map((tool) => (
+              <li
+                class="orbit-item"
+                style={`--x:${tool.x}%;--y:${tool.y}%;--fdelay:${tool.delay}s`}
+              >
+                <span class="chip" style={`--c:${accentVar[tool.accent]}`}>
+                  <span>{tool.name}</span>
+                </span>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,28 @@
+---
+import type { Content } from '../data/content';
+import { base } from '../lib/paths';
+import SectionHead from './SectionHead.astro';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+
+---
+
+<section class="section continuity" id="continuity" aria-labelledby="continuity-title">
+  <div class="wrap">
+    <SectionHead head={c.continuity} titleId="continuity-title" />
+    <figure class="streak" data-reveal>
+      <img
+        src={`${base}assets/streak.svg`}
+        width="800"
+        height="330"
+        loading="lazy"
+        alt={c.streakAlt}
+      />
+      <figcaption class="note">{c.streakNote}</figcaption>
+    </figure>
+  </div>
+</section>

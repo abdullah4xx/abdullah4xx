@@ -1,0 +1,50 @@
+---
+import type { Content, Locale } from '../data/content';
+import { base } from '../lib/paths';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+
+// Relative so the same build works at a domain root, a project path or a preview proxy.
+const onEnglish = c.locale === 'en';
+
+const targets: { locale: Locale; label: string; ariaLabel: string; href: string }[] = [
+  { locale: 'en', label: 'EN', ariaLabel: c.a11y.english, href: onEnglish ? './' : '../' },
+  { locale: 'ar', label: 'ع', ariaLabel: c.a11y.arabic, href: onEnglish ? 'ar/' : './' },
+];
+---
+
+<header class="header" id="header">
+  <div class="wrap header-in">
+    <a class="brand" href="#top" aria-label={c.a11y.backToTop}>
+      abdullah<span class="brand-dot">.</span>
+    </a>
+    <nav class="nav" aria-label={c.a11y.primaryNav}>
+      {
+        c.nav.map((item) => (
+          <a href={item.href}>{item.label}</a>
+        ))
+      }
+    </nav>
+    <div class="lang" role="group" aria-label={c.a11y.language}>
+      {
+        targets.map((target) => (
+          <a
+            class="lang-btn"
+            href={target.href}
+            hreflang={target.locale}
+            lang={target.locale}
+            aria-label={target.ariaLabel}
+            aria-current={c.locale === target.locale ? 'true' : undefined}
+            data-lang-link={target.locale}
+          >
+            {target.label}
+          </a>
+        ))
+      }
+    </div>
+  </div>
+</header>

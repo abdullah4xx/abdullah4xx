@@ -1,0 +1,17 @@
+---
+import type { SectionHead as SectionHeadData } from '../data/content';
+
+interface Props {
+  head: SectionHeadData;
+  titleId: string;
+}
+
+const { head, titleId } = Astro.props;
+---
+
+<header class="sec-head" data-reveal>
+  <p class="kicker">
+    <span class="kicker-num">{head.number}</span><span>{head.kicker}</span>
+  </p>
+  <h2 class="sec-title" id={titleId}>{head.title}</h2>
+</header>

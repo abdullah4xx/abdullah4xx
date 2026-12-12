@@ -1,0 +1,19 @@
+{
+  "name": "abdullah-portfolio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Chalkboard portfolio for Abdullah — Astro + TypeScript, bilingual EN/AR.",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/relativize.mjs",
+    "preview": "astro preview",
+    "typecheck": "tsc -p tsconfig.check.json"
+  },
+  "dependencies": {
+    "astro": "^5.18.2"
+  },
+  "devDependencies": {
+    "typescript": "^5.6.3"
+  }
+}

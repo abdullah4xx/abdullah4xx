@@ -1,0 +1,27 @@
+---
+interface Props {
+  words: string[];
+  a11y: string;
+}
+
+const { words, a11y } = Astro.props;
+const seps = ['∑', '∫', 'π', '∞'];
+---
+
+<div class="ticker" aria-hidden="true">
+  <div class="ticker-track">
+    {
+      [0, 1].map(() => (
+        <div class="ticker-group">
+          {words.map((word, i) => (
+            <>
+              <span class="t-item">{word}</span>
+              <span class="t-sep">{seps[i % seps.length]}</span>
+            </>
+          ))}
+        </div>
+      ))
+    }
+  </div>
+</div>
+<p class="sr-only">{a11y}</p>
