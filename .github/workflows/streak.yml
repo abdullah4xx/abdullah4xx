@@ -1,0 +1,36 @@
+name: streak
+
+on:
+  schedule: [{cron: "23 3 * * *"}]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: streak
+  cancel-in-progress: false
+
+jobs:
+  card:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Draw the contribution card
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_LOGIN: abdullah4xx
+        run: python3 scripts/streak_card.py assets/streak.svg
+
+      - name: Commit it if it changed
+        run: |
+          if git diff --quiet -- assets/streak.svg; then
+            echo "no change today"
+            exit 0
+          fi
+          git config user.name "abdullah4xx"
+          git config user.email "abdullah684u@gmail.com"
+          git add assets/streak.svg
+          git commit -m "Redraw the contribution card"
+          git push
