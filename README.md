@@ -1,6 +1,8 @@
 <p align="center"><img src="assets/header.svg" width="100%" alt="abdullah: I build apps and tools"></p>
 
-**عبدالله** · I'm Abdullah. Egyptian, eighteen. I build with code: agents and the tools they need to act on a real machine, the full stack behind the things I ship, and Android apps when the thing belongs on a phone.
+<p align="center"><b>عبدالله</b></p>
+
+I'm Abdullah. Egyptian, eighteen. I build with code: agents and the tools they need to act on a real machine, the full stack behind the things I ship, and Android apps when the thing belongs on a phone.
 
 Most of what I make starts as something I wanted to use myself: an agent that can actually drive a desktop, a task list that doesn't nag, a counter that sits quietly on the home screen. Small, sharp tools that open fast, work offline, and never ask you to sign up for anything. Computer science is where I'm heading.
 
