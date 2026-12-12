@@ -1,20 +1,24 @@
 # عبدالله · Abdullah
 
-I'm Abdullah. Egyptian, eighteen, and I build Android apps.
+I'm Abdullah. Egyptian, eighteen. I build with code: agents and the tools they need to act on a real machine, the full stack behind the things I ship, and Android apps when the thing belongs on a phone.
 
-Most of what I make starts as something I wanted on my own phone: a task list that doesn't nag, a counter that sits quietly on the home screen, a glass surface that doesn't look like a screenshot of glass. Small tools that open fast, work offline, and never ask you to sign up for anything.
-
-Computer science is where I'm heading.
+Most of what I make starts as something I wanted to use myself: an agent that can actually drive a desktop, a task list that doesn't nag, a counter that sits quietly on the home screen. Small, sharp tools that open fast, work offline, and never ask you to sign up for anything. Computer science is where I'm heading.
 
 <p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
 ## What I'm building
 
-### GlassTodo · a quiet task list for Android
+### computer-use-mcp · a desktop an agent can actually drive
 
-Kotlin and Jetpack Compose, one list, a home-screen widget, and no account anywhere. A task goes in on one line at the top of today. It can repeat, carry a time, last a whole day, or span to a last day you pick. It reminds you once when the time comes instead of nagging, and finishing something dissolves the card into dust.
+A local MCP server that gives an agent full control of a Hyprland/Wayland desktop: 102 tools for input, screens, windows and workspaces, clipboard, media, files, captures and recordings, with a rotating audit log of everything it did. The mouse paths and the typing look human instead of teleporting, and grouped tools plus operator sequences cut the round trips without loosening what gets audited.
 
-Sync is optional: a small Cloudflare Worker with a D1 database holds the same tasks and serves a web app, so a task added in the browser is on the phone the next time it opens. The app updates itself from its own releases. It downloads the APK, refuses anything not signed with the same key as the installed app, and hands it to the installer.
+[Repo](https://github.com/abdullah4xx/computer-use-mcp)
+
+### GlassTodo · a quiet task list, and the stack behind it
+
+The app is Kotlin and Jetpack Compose: one list, a home-screen widget, no account anywhere. A task goes in on one line at the top of today, it can repeat, carry a time, last a whole day or span to a last day you pick, it reminds you once instead of nagging, and finishing something dissolves the card into dust.
+
+Behind it is a Cloudflare Worker with a D1 database serving the same tasks as an API and a web app, with tombstone deletes so a delete travels between devices. The releases run themselves: a tag builds, signs and publishes the APK, and a second workflow boots an emulator, takes the screenshots in the repo and records a clip, so the pictures can't drift from the app. The app then updates itself from its own releases, checking the signature against the installed one before it hands anything to the installer.
 
 [Repo](https://github.com/abdullah4xx/GlassTodo) · [Latest release](https://github.com/abdullah4xx/GlassTodo/releases/latest) · [Page](https://abdullah4xx.github.io/GlassTodo/)
 
@@ -36,7 +40,7 @@ Eight liquid-glass and blur libraries, forked under my account and compared in o
 
 <p align="center"><img src="assets/orbit.svg" width="100%" alt="Kotlin, Python, TypeScript, JavaScript, Java, Dart, Linux"></p>
 
-Kotlin and Compose for Android. Python for the small things and whatever needs automating. TypeScript and JavaScript when something has to run in a browser. Java and Dart when a project asks for them. Linux is where the work happens.
+Kotlin and Compose for Android. TypeScript and JavaScript for agents, MCP servers and anything that has to run in a browser. Python for the small things and whatever needs automating. Java and Dart when a project asks for them. Linux is where the work happens.
 
 ## How I work
 
