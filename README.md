@@ -1,21 +1,45 @@
-# 💫 About Me:
-🔭 I’m currently working on: Working on a few ideas and projects, trying to build something cool.<br>👯 I’m looking to collaborate on: Any awesome project with people who love passion and developing ideas<br>🤝 I’m looking for help with: Anyone with experience helping me improve my code and make it cleaner and faster.<br>🌱 I’m currently learning: Every day I learn a new tech or tool, and I keep leveling myself up.<br>⚡ Fun fact: I genuinely love tweaking code and experimenting—that’s why I’m here!<br>💬 Ask me about: Coding, problem-solving, or any tech idea you want to discuss<br><br>
+<p align="center"><img src="assets/header.svg" width="100%" alt="abdullah: I build apps and tools"></p>
+<p align="center"><img src="assets/terminal.svg" width="100%" alt="Terminal introducing me"></p>
 
+<p align="center">I build things I want to use. Computer science is where I'm heading.</p>
 
-## 🌐 Socials:
-[![Facebook](https://img.shields.io/badge/Facebook-%231877F2.svg?logo=Facebook&logoColor=white)](https://facebook.com/abdullah4sx) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/abdullah_4_s) [![Pinterest](https://img.shields.io/badge/Pinterest-%23E60023.svg?logo=Pinterest&logoColor=white)](https://pinterest.com/abdullah4xx) [![Reddit](https://img.shields.io/badge/Reddit-%23FF4500.svg?logo=Reddit&logoColor=white)](https://reddit.com/user/abdullah4xx) [![Mastodon](https://img.shields.io/badge/-MASTODON-%232B90D9?logo=mastodon&logoColor=white)](https://mastodon.social/@abdullah684u) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:abdullah684u@gmail.com) 
+<br>
+<h3 align="center">My toolbox</h3>
 
-# 💻 Tech Stack:
-![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![.Net](https://img.shields.io/badge/.NET-5C2D91?style=for-the-badge&logo=.net&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe After Effects](https://img.shields.io/badge/Adobe%20After%20Effects-9999FF.svg?style=for-the-badge&logo=Adobe%20After%20Effects&logoColor=white) ![Adobe Audition](https://img.shields.io/badge/Adobe%20Audition-9999FF.svg?style=for-the-badge&logo=Adobe%20Audition&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/github%20actions-%232671E5.svg?style=for-the-badge&logo=githubactions&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![AMD](https://img.shields.io/badge/AMD-%23000000.svg?style=for-the-badge&logo=amd&logoColor=white) ![nVIDIA](https://img.shields.io/badge/nVIDIA-%2376B900.svg?style=for-the-badge&logo=nVIDIA&logoColor=white) ![Notion](https://img.shields.io/badge/Notion-%23000000.svg?style=for-the-badge&logo=notion&logoColor=white) ![Steam](https://img.shields.io/badge/steam-%23000000.svg?style=for-the-badge&logo=steam&logoColor=white) ![XFCE](https://img.shields.io/badge/XFCE-%232284F2.svg?style=for-the-badge&logo=xfce&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=abdullah4xx&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=abdullah4xx&theme=shadow_green&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=abdullah4xx&theme=shadow_green&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<p align="center"><img src="assets/orbit.svg" width="100%" alt="Languages I use"></p>
 
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=abdullah4xx&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<br>
+<h3 align="center">How I work</h3>
 
----
-[![](https://komarev.com/ghpvc/?username=abdullah4xx&icon=0&color=0)](https://visitcount.itsvg.in)
+<p align="center"><img src="assets/loop.svg" width="100%" alt="Idea, code, bug, fix, ship"></p>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<br>
+<h3 align="center">The journey so far</h3>
+
+<p align="center"><img src="assets/journey.svg" width="100%" alt="Timeline of my projects"></p>
+
+<table align="center">
+<tr><td><a href="https://github.com/abdullah4xx/Gitdesk"><b>Gitdesk</b></a></td><td>Android as a second display for Linux</td></tr>
+<tr><td><a href="https://github.com/abdullah4xx/Resonix"><b>Resonix</b></a></td><td>A music and Quran player for Android</td></tr>
+<tr><td><a href="https://github.com/abdullah4xx/shulker-barrel"><b>shulker-barrel</b></a></td><td>A barrel that keeps its items</td></tr>
+<tr><td><a href="https://github.com/abdullah4xx/Lumi"><b>Lumi</b></a></td><td>4K wallpapers for GNOME</td></tr>
+<tr><td><a href="https://github.com/abdullah4xx/GlassTodo"><b>GlassTodo</b></a></td><td>A quiet task list for Android</td></tr>
+<tr><td><a href="https://github.com/abdullah4xx/Wird"><b>Wird</b></a></td><td>A tasbih counter on your home screen</td></tr>
+</table>
+
+<br>
+<h3 align="center">Consistency</h3>
+
+<p align="center"><img src="https://streak-stats.demolab.com/?user=abdullah4xx&background=000000&hide_border=true&border_radius=16&card_width=800&stroke=ff9f0a&ring=ffd60a&fire=ff453a&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffd60a&sideLabels=4dabf7&dates=bbbbbb" width="100%" alt="GitHub streak"></p>
+<p align="center"><img src="https://github-readme-activity-graph.vercel.app/graph?username=abdullah4xx&bg_color=000000&color=ffffff&line=ffd60a&point=ff453a&area=true&hide_border=true&radius=16" width="100%" alt="Contribution activity graph"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/abdullah4xx/abdullah4xx/output/snake.svg" width="100%" alt="Snake eating my contributions"></p>
+
+<br>
+<p align="center">
+<a href="https://instagram.com/abdullah_4_s"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=ffd60a" alt="Instagram"></a>
+<a href="https://reddit.com/user/abdullah4xx"><img src="https://img.shields.io/badge/Reddit-000000?style=for-the-badge&logo=reddit&logoColor=ffd60a" alt="Reddit"></a>
+<a href="mailto:abdullah684u@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=ffd60a" alt="Email"></a>
+<a href="https://facebook.com/abdullah4sx"><img src="https://img.shields.io/badge/Facebook-000000?style=for-the-badge&logo=facebook&logoColor=ffd60a" alt="Facebook"></a>
+<a href="https://pinterest.com/abdullah4xx"><img src="https://img.shields.io/badge/Pinterest-000000?style=for-the-badge&logo=pinterest&logoColor=ffd60a" alt="Pinterest"></a>
+<a href="https://mastodon.social/@abdullah684u"><img src="https://img.shields.io/badge/Mastodon-000000?style=for-the-badge&logo=mastodon&logoColor=ffd60a" alt="Mastodon"></a>
+</p>
