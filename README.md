@@ -59,10 +59,10 @@ Not a screenshot. A workflow in this repo reads my contribution calendar every n
 <p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
 <p align="center">
-<a href="https://instagram.com/abdullah_4_s">Instagram</a> ·
-<a href="https://reddit.com/user/abdullah4xx">Reddit</a> ·
-<a href="mailto:abdullah684u@gmail.com">Email</a> ·
-<a href="https://facebook.com/abdullah4sx">Facebook</a> ·
-<a href="https://pinterest.com/abdullah4xx">Pinterest</a> ·
-<a href="https://mastodon.social/@abdullah684u">Mastodon</a>
+<a href="https://instagram.com/abdullah_4_s"><img src="assets/social-instagram-en.svg" height="32" alt="Instagram"></a>
+<a href="https://reddit.com/user/abdullah4xx"><img src="assets/social-reddit-en.svg" height="32" alt="Reddit"></a>
+<a href="mailto:abdullah684u@gmail.com"><img src="assets/social-email-en.svg" height="32" alt="Email"></a>
+<a href="https://facebook.com/abdullah4sx"><img src="assets/social-facebook-en.svg" height="32" alt="Facebook"></a>
+<a href="https://pinterest.com/abdullah4xx"><img src="assets/social-pinterest-en.svg" height="32" alt="Pinterest"></a>
+<a href="https://mastodon.social/@abdullah684u"><img src="assets/social-mastodon-en.svg" height="32" alt="Mastodon"></a>
 </p>

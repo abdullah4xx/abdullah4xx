@@ -79,10 +79,10 @@
 <p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
 <p align="center">
-<a href="https://instagram.com/abdullah_4_s">إنستغرام</a> ·
-<a href="https://reddit.com/user/abdullah4xx">ريديت</a> ·
-<a href="mailto:abdullah684u@gmail.com">البريد</a> ·
-<a href="https://facebook.com/abdullah4sx">فيسبوك</a> ·
-<a href="https://pinterest.com/abdullah4xx">بينترست</a> ·
-<a href="https://mastodon.social/@abdullah684u">ماستودون</a>
+<a href="https://instagram.com/abdullah_4_s"><img src="assets/social-instagram-ar.svg" height="32" alt="إنستغرام"></a>
+<a href="https://reddit.com/user/abdullah4xx"><img src="assets/social-reddit-ar.svg" height="32" alt="ريديت"></a>
+<a href="mailto:abdullah684u@gmail.com"><img src="assets/social-email-ar.svg" height="32" alt="البريد"></a>
+<a href="https://facebook.com/abdullah4sx"><img src="assets/social-facebook-ar.svg" height="32" alt="فيسبوك"></a>
+<a href="https://pinterest.com/abdullah4xx"><img src="assets/social-pinterest-ar.svg" height="32" alt="بينترست"></a>
+<a href="https://mastodon.social/@abdullah684u"><img src="assets/social-mastodon-ar.svg" height="32" alt="ماستودون"></a>
 </p>
