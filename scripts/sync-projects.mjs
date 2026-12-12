@@ -10,7 +10,14 @@ import { readFile, writeFile } from 'node:fs/promises';
 
 const OWNER = 'abdullah4xx';
 const OUT = new URL('../src/data/github-projects.json', import.meta.url);
-const CURATED = new Set(['computer-use-mcp', 'GlassTodo', 'Wird', 'glass-ui']);
+const CURATED = new Set([
+  'computer-use-mcp',
+  'GlassTodo',
+  'Wird',
+  'Gitdesk',
+  'cloudlink',
+  'lab',
+]);
 const PROFILE_REPO = OWNER;
 
 const headers = {

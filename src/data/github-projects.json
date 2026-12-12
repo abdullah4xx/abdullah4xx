@@ -1,17 +1,8 @@
 {
-  "syncedAt": "2026-12-12T19:46:46.128Z",
+  "syncedAt": "2026-12-12T20:03:01.646Z",
   "owner": "abdullah4xx",
   "total": 21,
   "repos": [
-    {
-      "name": "lab",
-      "description": "",
-      "url": "https://github.com/abdullah4xx/lab",
-      "homepage": "",
-      "language": "Kotlin",
-      "stars": 0,
-      "pushedAt": "2026-12-11"
-    },
     {
       "name": "Redget",
       "description": "",
@@ -121,15 +112,6 @@
       "pushedAt": "2026-10-26"
     },
     {
-      "name": "cloudlink",
-      "description": "",
-      "url": "https://github.com/abdullah4xx/cloudlink",
-      "homepage": "",
-      "language": "Python",
-      "stars": 0,
-      "pushedAt": "2026-10-21"
-    },
-    {
       "name": "Resonix",
       "description": "",
       "url": "https://github.com/abdullah4xx/Resonix",
@@ -146,15 +128,6 @@
       "language": "JavaScript",
       "stars": 0,
       "pushedAt": "2026-10-16"
-    },
-    {
-      "name": "Gitdesk",
-      "description": "GitDesk is a fast and lightweight solution designed to turn any Android device into a secondary display for Linux via a direct wired connection",
-      "url": "https://github.com/abdullah4xx/Gitdesk",
-      "homepage": "",
-      "language": "Kotlin",
-      "stars": 0,
-      "pushedAt": "2026-10-15"
     }
   ]
 }

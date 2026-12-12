@@ -3,11 +3,13 @@
  * Every string that reaches the page lives here; components stay presentational.
  */
 
+import { age, ageArticle, ageArticleCap } from './age';
+
 export type Locale = 'en' | 'ar';
 export type Direction = 'ltr' | 'rtl';
 export type Accent = 'lime' | 'blue' | 'orange' | 'chalk';
-export type DoodleName = 'terminal' | 'checklist' | 'beads' | 'stack';
-export type ProjectId = 'computer-use-mcp' | 'glasstodo' | 'wird' | 'glass-ui';
+export type DoodleName = 'terminal' | 'checklist' | 'beads' | 'stack' | 'monitor' | 'network';
+export type ProjectId = 'computer-use-mcp' | 'glasstodo' | 'wird' | 'gitdesk' | 'cloudlink' | 'lab';
 export type LinkKey = 'repo' | 'release' | 'page';
 
 export interface Action {
@@ -57,6 +59,28 @@ export interface About {
   paragraphs: string[];
   cardKicker: string;
   facts: Fact[];
+}
+
+export interface Playground {
+  head: SectionHead;
+  intro: string;
+  scene: { label: string; hint: string; fallback: string };
+  memory: {
+    title: string;
+    note: string;
+    moves: string;
+    best: string;
+    win: string;
+    restart: string;
+    cardLabel: string;
+  };
+  loop: {
+    title: string;
+    note: string;
+    solved: string;
+    reset: string;
+    mistakes: string;
+  };
 }
 
 export interface ReposCopy {
@@ -116,13 +140,31 @@ const projectStructure: ProjectStructure[] = [
     links: [{ key: 'repo', href: 'https://github.com/abdullah4xx/Wird' }],
   },
   {
-    id: 'glass-ui',
+    id: 'gitdesk',
     index: '04',
-    title: 'glass-ui',
-    accent: 'chalk',
+    title: 'GitDesk',
+    accent: 'blue',
+    doodle: 'monitor',
+    tags: ['Android', 'Linux', 'Streaming'],
+    links: [{ key: 'repo', href: 'https://github.com/abdullah4xx/Gitdesk' }],
+  },
+  {
+    id: 'cloudlink',
+    index: '05',
+    title: 'CloudLink',
+    accent: 'lime',
+    doodle: 'network',
+    tags: ['Python', 'Kotlin', 'Protocol'],
+    links: [{ key: 'repo', href: 'https://github.com/abdullah4xx/cloudlink' }],
+  },
+  {
+    id: 'lab',
+    index: '06',
+    title: 'lab',
+    accent: 'orange',
     doodle: 'stack',
-    tags: ['Android', 'UI', 'Reference'],
-    links: [{ key: 'repo', href: 'https://github.com/abdullah4xx/glass-ui' }],
+    tags: ['Kotlin', 'Compose', 'AGSL'],
+    links: [{ key: 'repo', href: 'https://github.com/abdullah4xx/lab' }],
   },
 ];
 
@@ -140,9 +182,17 @@ const projectCopy = {
       summary: 'A tasbih counter for the home screen.',
       body: 'A counter for the home screen: five dhikr and your own, one tap per count straight from the widget. Every tap is written down with its moment, so the widget and the app count from the same record.',
     },
-    'glass-ui': {
-      summary: 'An index of Android glass libraries.',
-      body: "Eight liquid-glass and blur libraries, forked under my account and compared in one table: what each one is, the API level where it stops being full quality, release, stars, last commit. I didn't write them; I forked them, built with them and wrote down where they differ.",
+    gitdesk: {
+      summary: 'A phone that works as a second screen.',
+      body: 'A USB second monitor for Linux: a .deb on the computer, an APK on the phone, and H.264 video over the cable with live frame rate, latency and bitrate. It was tuned on a mid-range tablet, so it holds up on hardware that is not new.',
+    },
+    cloudlink: {
+      summary: 'Files between phone and PC, without the cloud.',
+      body: 'Moves files between an Android phone and a Linux computer over the local network: no internet, no account, no relay server. The two devices pair once with a six-digit code, then every connection is authenticated both ways and end-to-end encrypted, against one protocol spec that the Python and Kotlin sides both test.',
+    },
+    lab: {
+      summary: 'A bench for liquid glass on Android.',
+      body: 'A native Kotlin and Compose harness for glass effects: the backdrop is captured once per frame, a shader bends it at the rim using the shape\'s distance field, and a second shader lights the edge. Four tabs of experiments, each with its own log and inspector, all on real shaders rather than pictures.',
     },
   },
   ar: {
@@ -158,9 +208,17 @@ const projectCopy = {
       summary: 'عدّاد تسبيح على الشاشة الرئيسية',
       body: 'عدّاد على الشاشة الرئيسية: خمسة أذكار وأذكارك الخاصة، نقرة واحدة لكل عدّة من الودجت مباشرة. وكل نقرة تُكتب مع لحظتها، فيعدّ الودجت والتطبيق من السجل نفسه.',
     },
-    'glass-ui': {
-      summary: 'فهرس مكتبات الزجاج في أندرويد',
-      body: 'ثماني مكتبات للزجاج السائل والتمويه، متفرّعة تحت حسابي ومقارَنة في جدول واحد: ما هي كل واحدة، ومستوى الـAPI الذي تتوقف عنده عن الجودة الكاملة، وأحدث إصدار، والنجوم، وآخر تعديل. لم أكتبها؛ تفرّعت عنها وبنيت بها وكتبت أين تختلف.',
+    gitdesk: {
+      summary: 'هاتفك يعمل شاشةً ثانية',
+      body: 'شاشة ثانية لنظام لينكس عبر USB: حزمة .deb على الحاسوب، وAPK على الهاتف، وفيديو H.264 يمرّ في الكابل مع عرض حيّ لمعدل الإطارات والاستجابة ومعدل البت. جُرّب على جهاز لوحي من الفئة المتوسطة، فيصمد على عتاد ليس بجديد.',
+    },
+    cloudlink: {
+      summary: 'ملفات بين الهاتف والحاسوب، بلا سحابة',
+      body: 'ينقل الملفات بين هاتف أندرويد وحاسوب لينكس عبر الشبكة المحلية: بلا إنترنت، وبلا حساب، وبلا خادم وسيط. تُقرن الأجهزة مرة واحدة برمز من ستة أرقام، ثم يصبح كل اتصال موثّقًا من الطرفين ومشفّرًا تمامًا، وفق مواصفة بروتوكول واحدة يختبر كلٌّ من جانبي Python وKotlin نفسه عليها.',
+    },
+    lab: {
+      summary: 'مختبر للزجاج السائل على أندرويد',
+      body: 'أداة تجارب بـ Kotlin وCompose الأصليتين لتأثيرات الزجاج: تُلتقط الخلفية مرة كل إطار، ويُزيحها مظلّل عند الحافة بحقل المسافة الخاص بالشكل، ثم يضيء مظلّل ثانٍ الحرف. أربعة تبويبات للتجارب، لكل منها سجلّها وفاحصها، وكلها بمظلّلات حقيقية لا بصور.',
     },
   },
 } satisfies Record<Locale, Record<ProjectId, ProjectCopy>>;
@@ -240,6 +298,7 @@ export interface Content {
   work: SectionHead;
   projects: Project[];
   repos: ReposCopy;
+  play: Playground;
   method: SectionHead;
   steps: Step[];
   toolbox: SectionHead;
@@ -288,8 +347,8 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: 'Abdullah — I build apps and tools',
       description:
-        'Abdullah — an 18-year-old full-stack developer from Egypt. I use agentic coding to build practical apps and tools, and I work from Arch Linux.',
-      ogDescription: '18-year-old full-stack developer from Egypt. Agentic coding, Arch Linux, Android.',
+        `Abdullah — ${ageArticle} ${age}-year-old full-stack developer from Egypt. I use agentic coding to build practical apps and tools, and I work from Arch Linux.`,
+      ogDescription: `${age}-year-old full-stack developer from Egypt. Agentic coding, Arch Linux, Android.`,
       ogImageAlt: 'A chalk drawing of Abdullah in a hoodie on a blackboard.',
     },
     a11y: {
@@ -306,13 +365,14 @@ export const content: Record<Locale, Content> = {
       { label: 'Work', href: '#work' },
       { label: 'Method', href: '#method' },
       { label: 'Toolbox', href: '#toolbox' },
+      { label: 'Play', href: '#play' },
       { label: 'Contact', href: '#contact' },
     ],
     hero: {
       eyebrow: 'full-stack developer · agentic coding · android',
       titleLine1: 'I build',
       titleLine2: 'apps and tools.',
-      lead: 'An 18-year-old full-stack developer from Egypt. I build practical apps and tools with agentic coding, and I run everything from Arch Linux.',
+      lead: `${ageArticleCap} ${age}-year-old full-stack developer from Egypt. I build practical apps and tools with agentic coding, and I run everything from Arch Linux.`,
       method:
         'Ship it, use it, fix what breaks, then ship it again. I improve software by using it, not by rewriting it.',
       primaryCta: { label: "See what I'm building", href: '#work' },
@@ -325,7 +385,7 @@ export const content: Record<Locale, Content> = {
     tickerA11y: 'Ship it. Use it. Fix what breaks. Ship again.',
     about: {
       head: { number: '00', kicker: 'about', title: 'The person behind the chalk' },
-      lead: "I'm Abdullah, an 18-year-old software developer. I was born in Egypt, where I still live today.",
+      lead: `I'm Abdullah, ${ageArticle} ${age}-year-old software developer. I was born in Egypt, where I still live today.`,
       paragraphs: [
         "I'm a full-stack developer and an active user of agentic coding. I build practical tools and software solutions to simplify my daily life, solve problems I encounter, and make everyday tasks easier.",
         "I believe that a solution shouldn't remain personal when it could benefit others. That's why I share my projects, hoping they can help someone facing the same challenges I once faced.",
@@ -333,7 +393,7 @@ export const content: Record<Locale, Content> = {
       cardKicker: 'at a glance',
       facts: [
         { label: 'now', value: 'Building agent tooling and Android apps' },
-        { label: 'age', value: '18' },
+        { label: 'age', value: `${age}` },
         { label: 'from', value: 'Egypt' },
         { label: 'system', value: 'Arch Linux · Hyprland' },
         { label: 'workflow', value: 'Agentic coding, reviewed by hand' },
@@ -349,6 +409,32 @@ export const content: Record<Locale, Content> = {
       countNoun: 'public repositories',
       updated: 'updated',
       all: 'All repositories',
+    },
+    play: {
+      head: { number: '05', kicker: 'playground', title: 'Take a break' },
+      intro:
+        'Three small things to pass the time: a solid you can turn, a memory game, and the loop put back together.',
+      scene: {
+        label: 'A dashed chalk solid turning in space',
+        hint: 'drag to rotate',
+        fallback: 'This browser cannot draw the 3D scene.',
+      },
+      memory: {
+        title: 'Code memory',
+        note: 'Six pairs of symbols. Find them all.',
+        moves: 'moves',
+        best: 'best',
+        win: 'Solved in {n} moves.',
+        restart: 'Play again',
+        cardLabel: 'Symbol card',
+      },
+      loop: {
+        title: 'Rebuild the loop',
+        note: 'Tap the five steps in the order they happen.',
+        solved: 'That is the whole loop. Well done.',
+        reset: 'Shuffle again',
+        mistakes: 'mistakes',
+      },
     },
     method: { number: '02', kicker: 'method', title: 'The loop, drawn' },
     steps: [
@@ -368,7 +454,7 @@ export const content: Record<Locale, Content> = {
     streakNote:
       'This is not a screenshot. A workflow in this repository reads my contribution calendar every night and redraws the card in the same colors as the page.',
     contact: {
-      head: { number: '05', kicker: 'contact', title: 'Contact' },
+      head: { number: '06', kicker: 'contact', title: 'Contact' },
       titleLead: "Let's build",
       titleAccent: 'something.',
       email: 'abdullah684u@gmail.com',
@@ -387,8 +473,8 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: 'عبدالله — أبني التطبيقات والأدوات',
       description:
-        'عبدالله — مطور متكامل من مصر، أبلغ من العمر 18 عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding، وأعمل من Arch Linux.',
-      ogDescription: 'مطور متكامل من مصر، 18 عامًا. Agentic Coding وArch Linux وأندرويد.',
+        `عبدالله — مطور متكامل من مصر، أبلغ من العمر ${age} عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding، وأعمل من Arch Linux.`,
+      ogDescription: `مطور متكامل من مصر، ${age} عامًا. Agentic Coding وArch Linux وأندرويد.`,
       ogImageAlt: 'رسم بالطباشير لعبدالله بسترة على سبورة.',
     },
     a11y: {
@@ -405,13 +491,14 @@ export const content: Record<Locale, Content> = {
       { label: 'أعمالي', href: '#work' },
       { label: 'المنهج', href: '#method' },
       { label: 'الأدوات', href: '#toolbox' },
+      { label: 'العب', href: '#play' },
       { label: 'تواصل', href: '#contact' },
     ],
     hero: {
       eyebrow: 'مطوّر متكامل · Agentic Coding · أندرويد',
       titleLine1: 'أبني',
       titleLine2: 'التطبيقات والأدوات.',
-      lead: 'مطور متكامل من مصر، أبلغ من العمر 18 عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding، وأعمل من Arch Linux.',
+      lead: `مطور متكامل من مصر، أبلغ من العمر ${age} عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding، وأعمل من Arch Linux.`,
       method:
         'أُطلق العمل، ثم أستخدمه، فأُصلح ما ينكسر، ثم أُطلقه من جديد. أُحسّن البرمجيات بالاستخدام لا بإعادة الكتابة.',
       primaryCta: { label: 'شاهد ما أبنيه', href: '#work' },
@@ -423,7 +510,7 @@ export const content: Record<Locale, Content> = {
     tickerA11y: 'أطلقه. استخدمه. أصلح ما ينكسر. أطلقه من جديد.',
     about: {
       head: { number: '00', kicker: 'نبذة', title: 'الشخص الذي خلف الطباشير' },
-      lead: 'أنا عبدالله، مطور برمجيات أبلغ من العمر 18 عامًا. وُلدت في مصر، ولا أزال أقيم فيها حتى اليوم.',
+      lead: `أنا عبدالله، مطور برمجيات أبلغ من العمر ${age} عامًا. وُلدت في مصر، ولا أزال أقيم فيها حتى اليوم.`,
       paragraphs: [
         'أعمل كمطور متكامل (Full-Stack Developer)، وأستخدم تقنيات البرمجة المعتمدة على الوكلاء الذكيين (Agentic Coding). أعمل على بناء أدوات وحلول برمجية عملية بهدف تبسيط حياتي اليومية، وحل المشكلات التي أواجهها، وجعل المهام اليومية أكثر سهولة.',
         'أؤمن بأن الحلول لا ينبغي أن تظل حكرًا على أصحابها ما دامت قادرة على إفادة الآخرين. لذلك أشارك مشاريعي، آملًا أن تساعد شخصًا آخر يواجه التحديات نفسها التي واجهتها.',
@@ -431,7 +518,7 @@ export const content: Record<Locale, Content> = {
       cardKicker: 'لمحة سريعة',
       facts: [
         { label: 'الآن', value: 'أبني أدوات الوكلاء وتطبيقات أندرويد' },
-        { label: 'العمر', value: '18 عامًا' },
+        { label: 'العمر', value: `${age} عامًا` },
         { label: 'من', value: 'مصر' },
         { label: 'النظام', value: 'Arch Linux · Hyprland' },
         { label: 'الأسلوب', value: 'Agentic Coding بمراجعة يدوية' },
@@ -447,6 +534,31 @@ export const content: Record<Locale, Content> = {
       countNoun: 'مستودعًا عامًا',
       updated: 'آخر تحديث',
       all: 'كل المستودعات',
+    },
+    play: {
+      head: { number: '05', kicker: 'الملعب', title: 'استراحة قصيرة' },
+      intro: 'ثلاثة أشياء صغيرة تقضي بها الوقت: مجسّم يمكنك تدويره، ولعبة ذاكرة، والحلقة تعود إلى ترتيبها.',
+      scene: {
+        label: 'مجسّم بالطباشير المتقطّع يدور في الفضاء',
+        hint: 'اسحب لتدوير',
+        fallback: 'هذا المتصفح لا يستطيع رسم المشهد ثلاثي الأبعاد.',
+      },
+      memory: {
+        title: 'ذاكرة الرموز',
+        note: 'ستة أزواج من الرموز. اعثر عليها كلها.',
+        moves: 'حركة',
+        best: 'أفضل نتيجة',
+        win: 'حُلّت في {n} حركة.',
+        restart: 'العب مرة أخرى',
+        cardLabel: 'بطاقة رمز',
+      },
+      loop: {
+        title: 'رتّب الحلقة',
+        note: 'اضغط الخطوات الخمس بترتيب حدوثها.',
+        solved: 'هذه هي الحلقة كاملة. أحسنت.',
+        reset: 'اخلطها من جديد',
+        mistakes: 'أخطاء',
+      },
     },
     method: { number: '02', kicker: 'المنهج', title: 'الحلقة مرسومة' },
     steps: [
@@ -466,7 +578,7 @@ export const content: Record<Locale, Content> = {
     streakNote:
       'هذه ليست صورة. سير عمل في هذا المستودع يقرأ تقويم مساهماتي كل ليلة، ويعيد رسم البطاقة بألوان الصفحة نفسها.',
     contact: {
-      head: { number: '05', kicker: 'تواصل', title: 'تواصل' },
+      head: { number: '06', kicker: 'تواصل', title: 'تواصل' },
       titleLead: 'لنبنِ',
       titleAccent: 'شيئًا.',
       email: 'abdullah684u@gmail.com',

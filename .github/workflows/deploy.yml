@@ -30,6 +30,7 @@ jobs:
       - run: npm run build
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BIRTH_DATE: ${{ secrets.BIRTH_DATE }}
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist

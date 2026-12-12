@@ -68,4 +68,28 @@ const { name } = Astro.props;
       </>
     )
   }
+  {
+    name === 'monitor' && (
+      <>
+        <rect x="7" y="13" width="40" height="26" rx="4" transform="rotate(-1 27 26)" />
+        <path d="M20 45h15" />
+        <path d="M27 39v6" />
+        <rect x="38" y="27" width="17" height="27" rx="4" transform="rotate(4 46 40)" />
+        <path d="M45 49h3" />
+      </>
+    )
+  }
+  {
+    name === 'network' && (
+      <>
+        <circle cx="14" cy="18" r="6" />
+        <circle cx="50" cy="22" r="6" />
+        <circle cx="32" cy="48" r="6" />
+        <path d="M20 20l24 2" />
+        <path d="M18 24l10 18" />
+        <path d="M46 28l-9 14" />
+        <path d="M31 34l8-8" />
+      </>
+    )
+  }
 </svg>

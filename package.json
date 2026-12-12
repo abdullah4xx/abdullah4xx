@@ -12,9 +12,11 @@
     "sync": "node scripts/sync-projects.mjs"
   },
   "dependencies": {
-    "astro": "^5.18.2"
+    "astro": "^5.18.2",
+    "three": "^0.169.0"
   },
   "devDependencies": {
+    "@types/three": "^0.169.0",
     "typescript": "^5.6.3"
   }
 }

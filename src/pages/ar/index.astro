@@ -7,6 +7,7 @@ import Work from '../../components/Work.astro';
 import Method from '../../components/Method.astro';
 import Toolbox from '../../components/Toolbox.astro';
 import Continuity from '../../components/Continuity.astro';
+import Playground from '../../components/Playground.astro';
 import Contact from '../../components/Contact.astro';
 import { getContent } from '../../data/content';
 
@@ -21,5 +22,6 @@ const c = getContent('ar');
   <Method content={c} />
   <Toolbox content={c} />
   <Continuity content={c} />
+  <Playground content={c} />
   <Contact content={c} />
 </Base>

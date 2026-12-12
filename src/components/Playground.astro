@@ -1,0 +1,137 @@
+---
+import type { Content } from '../data/content';
+import SectionHead from './SectionHead.astro';
+
+interface Props {
+  content: Content;
+}
+
+const { content: c } = Astro.props;
+const symbols = ['λ', 'Σ', 'π', '∫', '√', '∞'];
+const cards = symbols.flatMap((symbol, pair) => [
+  { symbol, pair, key: `${pair}-a` },
+  { symbol, pair, key: `${pair}-b` },
+]);
+---
+
+<section class="section play" id="play" aria-labelledby="play-title">
+  <div class="wrap">
+    <SectionHead head={c.play.head} titleId="play-title" />
+    <p class="play-intro" data-reveal>{c.play.intro}</p>
+
+    <div class="play-grid">
+      <div class="stage-panel" data-reveal>
+        <div class="stage" id="chalk-stage" role="img" aria-label={c.play.scene.label}>
+          <canvas aria-hidden="true"></canvas>
+        </div>
+        <div class="stage-foot">
+          <span class="stage-tag">{c.play.head.kicker}</span>
+          <span class="stage-hint">{c.play.scene.hint}</span>
+        </div>
+        <p class="stage-fallback" data-stage-fallback hidden>{c.play.scene.fallback}</p>
+      </div>
+
+      <div
+        class="game-card"
+        data-game="memory"
+        data-win={c.play.memory.win}
+        data-moves-label={c.play.memory.moves}
+        data-best-label={c.play.memory.best}
+        data-reveal
+      >
+        <header class="game-head">
+          <h3 class="game-title">{c.play.memory.title}</h3>
+          <p class="game-note">{c.play.memory.note}</p>
+        </header>
+        <div class="memory-board" data-board>
+          {
+            cards.map((card) => (
+              <button
+                type="button"
+                class="memo"
+                data-pair={card.pair}
+                aria-label={c.play.memory.cardLabel}
+              >
+                <span class="memo-face" aria-hidden="true">
+                  {card.symbol}
+                </span>
+              </button>
+            ))
+          }
+        </div>
+        <div class="game-foot">
+          <span class="game-meter" data-moves>0 {c.play.memory.moves}</span>
+          <span class="game-meter game-best" data-best></span>
+          <button type="button" class="game-reset" data-restart>{c.play.memory.restart}</button>
+        </div>
+        <p class="game-status" data-status aria-live="polite"></p>
+      </div>
+
+      <div
+        class="game-card"
+        data-game="loop"
+        data-solved={c.play.loop.solved}
+        data-mistakes-label={c.play.loop.mistakes}
+        data-reveal
+      >
+        <header class="game-head">
+          <h3 class="game-title">{c.play.loop.title}</h3>
+          <p class="game-note">{c.play.loop.note}</p>
+        </header>
+        <ol class="puzzle-track" data-track aria-hidden="true">
+          {
+            c.steps.map((step, i) => (
+              <li class="puzzle-slot">
+                <span class="slot-num">{String(i + 1).padStart(2, '0')}</span>
+              </li>
+            ))
+          }
+        </ol>
+        <ul class="puzzle-pool" data-pool>
+          {
+            c.steps.map((step, i) => (
+              <li>
+                <button type="button" class="chip-step" data-order={i + 1}>
+                  {step.title}
+                </button>
+              </li>
+            ))
+          }
+        </ul>
+        <div class="game-foot">
+          <span class="game-meter" data-progress>0/{c.steps.length}</span>
+          <span class="game-meter" data-mistakes>0 {c.play.loop.mistakes}</span>
+          <button type="button" class="game-reset" data-restart>{c.play.loop.reset}</button>
+        </div>
+        <p class="game-status" data-status aria-live="polite"></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<script>
+  import { mountGames } from '../scripts/games';
+
+  mountGames(document.querySelector('.play-grid') ?? document);
+
+  const stage = document.getElementById('chalk-stage');
+  if (stage) {
+    const load = (): void => {
+      void import('../scripts/chalk3d').then((module) => module.mountChalk(stage));
+    };
+    if ('IntersectionObserver' in window) {
+      const watcher = new IntersectionObserver(
+        (entries) => {
+          if (entries[0]?.isIntersecting) {
+            watcher.disconnect();
+            load();
+          }
+        },
+        { rootMargin: '320px' },
+      );
+      watcher.observe(stage);
+    } else {
+      load();
+    }
+  }
+</script>
