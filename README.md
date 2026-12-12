@@ -6,7 +6,7 @@
 
 ### Hey, I'm Abdullah.
 
-I'm 18, Egyptian, and a software engineer by practice. I build apps and the tools around them through agentic coding, work from Arch Linux on Hyprland, and learn everything I can about programming. The method is simple: ship, use, fix, ship again.
+I'm Abdullah, an 18-year-old full-stack developer from Egypt. I use agentic coding to build practical apps and tools that make daily tasks easier, and I share them so they can help anyone facing the same problems. The method is simple: ship, use, fix, ship again.
 
 **[Portfolio ↗](https://abdullah4xx.github.io/abdullah4xx/)** &nbsp;·&nbsp; [Repositories](https://github.com/abdullah4xx?tab=repositories) &nbsp;·&nbsp; [Email](mailto:abdullah684u@gmail.com)
 

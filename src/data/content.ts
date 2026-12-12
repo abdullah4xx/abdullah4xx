@@ -288,8 +288,8 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: 'Abdullah — I build apps and tools',
       description:
-        'Abdullah — 18, Egyptian software engineer. Agentic coding and full-stack, Arch Linux and Hyprland, Android apps and the tooling that lets agents drive a real machine.',
-      ogDescription: '18, Egyptian, software engineer. Agentic coding, Arch Linux, Android.',
+        'Abdullah — an 18-year-old full-stack developer from Egypt. I use agentic coding to build practical apps and tools, and I work from Arch Linux.',
+      ogDescription: '18-year-old full-stack developer from Egypt. Agentic coding, Arch Linux, Android.',
       ogImageAlt: 'A chalk drawing of Abdullah in a hoodie on a blackboard.',
     },
     a11y: {
@@ -309,12 +309,12 @@ export const content: Record<Locale, Content> = {
       { label: 'Contact', href: '#contact' },
     ],
     hero: {
-      eyebrow: 'software engineer · agentic coding · android',
+      eyebrow: 'full-stack developer · agentic coding · android',
       titleLine1: 'I build',
       titleLine2: 'apps and tools.',
-      lead: 'Software engineer, eighteen, Egyptian. I build apps and the tools around them: written through agents, running from Arch Linux, and finished down to the device.',
+      lead: 'An 18-year-old full-stack developer from Egypt. I build practical apps and tools with agentic coding, and I run everything from Arch Linux.',
       method:
-        "One method: ship it, use it until it shows me what's wrong, fix that. Improvement by use, not by rewrite.",
+        'Ship it, use it, fix what breaks, then ship it again. I improve software by using it, not by rewriting it.',
       primaryCta: { label: "See what I'm building", href: '#work' },
       secondaryCta: { label: 'Email me', href: 'mailto:abdullah684u@gmail.com' },
       portraitAlt:
@@ -325,11 +325,10 @@ export const content: Record<Locale, Content> = {
     tickerA11y: 'Ship it. Use it. Fix what breaks. Ship again.',
     about: {
       head: { number: '00', kicker: 'about', title: 'The person behind the chalk' },
-      lead: "I'm Abdullah — eighteen, Egyptian, and a software engineer by practice rather than by certificate.",
+      lead: "I'm Abdullah, an 18-year-old software developer. I was born in Egypt, where I still live today.",
       paragraphs: [
-        'I came to programming out of curiosity about how everything works, and stayed because the field never runs out of things to learn. I read across languages, tools and layers, and whatever I do not know yet becomes the next thing I study. The breadth is deliberate: it is how I pick the right tool instead of the familiar one.',
-        'My way of working is agentic coding. Agents write alongside me and I direct them — the architecture, the review, the decisions that stay human. Software arrives at the device faster that way without losing the reasoning behind it.',
-        'My desktop is Arch Linux on Hyprland, tuned down to the keystroke, and half of what I build starts there — including the tooling that lets an agent drive that same desktop. Android is where the work becomes something you hold in your hand. Computer science is the road I am still walking.',
+        "I'm a full-stack developer and an active user of agentic coding. I build practical tools and software solutions to simplify my daily life, solve problems I encounter, and make everyday tasks easier.",
+        "I believe that a solution shouldn't remain personal when it could benefit others. That's why I share my projects, hoping they can help someone facing the same challenges I once faced.",
       ],
       cardKicker: 'at a glance',
       facts: [
@@ -346,7 +345,7 @@ export const content: Record<Locale, Content> = {
     repos: {
       kicker: 'live from github',
       title: 'More from the workshop',
-      note: 'These entries are read from my public repositories at build time, so the list keeps itself current — no hand-edited project list.',
+      note: 'This list is generated from my public repositories at build time, so it stays current without manual edits.',
       countNoun: 'public repositories',
       updated: 'updated',
       all: 'All repositories',
@@ -367,7 +366,7 @@ export const content: Record<Locale, Content> = {
     streakAlt:
       'Contribution card: abdullah, current streak, longest streak and the last twelve months, with a snake running through the grid',
     streakNote:
-      'Not a screenshot. A workflow in this repo reads my contribution calendar every night and redraws this card, snake and all, in the same palette as the page.',
+      'This is not a screenshot. A workflow in this repository reads my contribution calendar every night and redraws the card in the same colors as the page.',
     contact: {
       head: { number: '05', kicker: 'contact', title: 'Contact' },
       titleLead: "Let's build",
@@ -388,8 +387,8 @@ export const content: Record<Locale, Content> = {
     meta: {
       title: 'عبدالله — أبني التطبيقات والأدوات',
       description:
-        'عبدالله — 18 عامًا، مهندس برمجيات مصري. Agentic Coding وتطوير متكامل، وArch Linux وHyprland، وتطبيقات أندرويد والأدوات التي تتيح للوكلاء تشغيل جهاز حقيقي.',
-      ogDescription: '18 عامًا، مصري، مهندس برمجيات. Agentic Coding وArch Linux وأندرويد.',
+        'عبدالله — مطور متكامل من مصر، أبلغ من العمر 18 عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding، وأعمل من Arch Linux.',
+      ogDescription: 'مطور متكامل من مصر، 18 عامًا. Agentic Coding وArch Linux وأندرويد.',
       ogImageAlt: 'رسم بالطباشير لعبدالله بسترة على سبورة.',
     },
     a11y: {
@@ -409,12 +408,12 @@ export const content: Record<Locale, Content> = {
       { label: 'تواصل', href: '#contact' },
     ],
     hero: {
-      eyebrow: 'مهندس برمجيات · Agentic Coding · أندرويد',
+      eyebrow: 'مطوّر متكامل · Agentic Coding · أندرويد',
       titleLine1: 'أبني',
       titleLine2: 'التطبيقات والأدوات.',
-      lead: 'مهندس برمجيات، ثمانية عشر عامًا، مصريّ. أبني التطبيقات والأدوات: أكتبها عبر الوكلاء، وأشغّلها من Arch Linux، وأكملها حتى الجهاز.',
+      lead: 'مطور متكامل من مصر، أبلغ من العمر 18 عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding، وأعمل من Arch Linux.',
       method:
-        'أعمل بمنهج واحد: أُطلق المنتج، ثم أستخدمه حتى تكشف التجربة عيوبه، فأُصلحها. التحسين بالتجربة الفعلية، لا بإعادة الكتابة.',
+        'أُطلق العمل، ثم أستخدمه، فأُصلح ما ينكسر، ثم أُطلقه من جديد. أُحسّن البرمجيات بالاستخدام لا بإعادة الكتابة.',
       primaryCta: { label: 'شاهد ما أبنيه', href: '#work' },
       secondaryCta: { label: 'راسلني', href: 'mailto:abdullah684u@gmail.com' },
       portraitAlt: 'رسم بالطباشير لعبدالله بسترة، تحيط به معادلات مكتوبة بخط اليد على سبورة',
@@ -424,11 +423,10 @@ export const content: Record<Locale, Content> = {
     tickerA11y: 'أطلقه. استخدمه. أصلح ما ينكسر. أطلقه من جديد.',
     about: {
       head: { number: '00', kicker: 'نبذة', title: 'الشخص الذي خلف الطباشير' },
-      lead: 'أنا عبدالله: ثمانية عشر عامًا، مصريّ، ومهندس برمجيات بالممارسة لا بالشهادة.',
+      lead: 'أنا عبدالله، مطور برمجيات أبلغ من العمر 18 عامًا. وُلدت في مصر، ولا أزال أقيم فيها حتى اليوم.',
       paragraphs: [
-        'بدأت رحلتي مع البرمجة بفضولٍ لمعرفة كيف تعمل الأشياء من الداخل، وبقيت فيها لأن هذا المجال لا يتوقف عن منحي ما أتعلّمه. أقرأ في اللغات والأدوات والطبقات جميعًا، وما لا أعرفه بعد يصبح درسي التالي. وهذا الاتساع اختيار مقصود: به أختار الأداة الصحيحة، لا الأداة المألوفة.',
-        'وأعمل بـ Agentic Coding: الوكلاء تكتب بجانبي وأنا أوجّهها — المعمارية والمراجعة والقرارات التي تبقى بشرية. بهذه الطريقة تصل البرمجيات إلى الجهاز أسرع، من دون أن تفقد منطقها.',
-        'سطح مكتبي هو Arch Linux على Hyprland، مضبوط حتى الضغطة الواحدة، ومنه يبدأ نصف ما أبنيه — ومنه أيضًا الأدوات التي تتيح للوكيل تشغيل السطح نفسه. أما أندرويد فهو حيث يصبح العمل شيئًا تحمله بيدك، وعلوم الحاسوب هي الطريق التي ما زلت أسلكها.',
+        'أعمل كمطور متكامل (Full-Stack Developer)، وأستخدم تقنيات البرمجة المعتمدة على الوكلاء الذكيين (Agentic Coding). أعمل على بناء أدوات وحلول برمجية عملية بهدف تبسيط حياتي اليومية، وحل المشكلات التي أواجهها، وجعل المهام اليومية أكثر سهولة.',
+        'أؤمن بأن الحلول لا ينبغي أن تظل حكرًا على أصحابها ما دامت قادرة على إفادة الآخرين. لذلك أشارك مشاريعي، آملًا أن تساعد شخصًا آخر يواجه التحديات نفسها التي واجهتها.',
       ],
       cardKicker: 'لمحة سريعة',
       facts: [
@@ -445,7 +443,7 @@ export const content: Record<Locale, Content> = {
     repos: {
       kicker: 'مباشرة من github',
       title: 'بقية الأعمال',
-      note: 'تُقرأ هذه القائمة من مستودعاتي العامة وقت البناء، فتبقى محدّثة تلقائيًا، بلا قائمة مشاريع مكتوبة يدويًا.',
+      note: 'تُولَّد هذه القائمة من مستودعاتي العامة وقت البناء، فتبقى محدّثة من دون تعديل يدوي.',
       countNoun: 'مستودعًا عامًا',
       updated: 'آخر تحديث',
       all: 'كل المستودعات',
@@ -466,7 +464,7 @@ export const content: Record<Locale, Content> = {
     streakAlt:
       'بطاقة المساهمات: اسمي، والستريك الحالي، والأطول، وآخر اثنا عشر شهرًا، والثعبان يجري في الشبكة',
     streakNote:
-      'ليست صورة. سير عمل في هذا المستودع يقرأ تقويم مساهماتي كل ليلة ويعيد رسم هذه البطاقة، بما فيها الثعبان، بنفس ألوان الصفحة.',
+      'هذه ليست صورة. سير عمل في هذا المستودع يقرأ تقويم مساهماتي كل ليلة، ويعيد رسم البطاقة بألوان الصفحة نفسها.',
     contact: {
       head: { number: '05', kicker: 'تواصل', title: 'تواصل' },
       titleLead: 'لنبنِ',
