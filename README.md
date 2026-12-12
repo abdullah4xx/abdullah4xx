@@ -46,11 +46,9 @@ I ship it, then use it until it annoys me, then fix that. It is why GlassTodo is
 
 ## Continuity
 
-<p align="center"><img src="assets/streak.svg" width="100%" alt="Contribution card: current streak, longest streak, and the last twelve months"></p>
+<p align="center"><img src="assets/streak.svg" width="100%" alt="Contribution card: my name, current streak, longest streak and the last twelve months, with the snake running through the grid"></p>
 
-<p align="center"><img src="https://raw.githubusercontent.com/abdullah4xx/abdullah4xx/output/snake.svg" width="100%" alt="Snake eating my contributions"></p>
-
-Neither of these is a screenshot. The card is drawn by a workflow in this repo: it reads my contribution calendar every night and redraws it in the same palette as the rest of the page. The snake is the usual contribution snake, also built here.
+Not a screenshot. A workflow in this repo reads my contribution calendar every night and redraws this card, snake and all, in the same palette as the rest of the page.
 
 <p align="center"><img src="assets/rule.svg" width="100%" alt=""></p>
 
