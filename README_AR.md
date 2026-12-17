@@ -47,8 +47,8 @@ Kotlin وCompose لأندرويد، وTypeScript وPython لأدوات الوك�
 <p>
 <a href="https://github.com/abdullah4xx/computer-use-mcp">computer-use-mcp</a> — سطح مكتب يستطيع الوكيل تشغيله<br>
 <a href="https://github.com/abdullah4xx/GlassTodo">GlassTodo</a> — قائمة مهام لأندرويد · <a href="https://github.com/abdullah4xx/GlassTodo/releases/latest">أحدث إصدار</a> · <a href="https://abdullah4xx.github.io/GlassTodo/">الصفحة</a><br>
-<a href="https://github.com/abdullah4xx/Wird">Wird</a> — عدّاد تسبيح على الشاشة الرئيسية<br>
-<a href="https://github.com/abdullah4xx/glass-ui">glass-ui</a> — فهرس مكتبات الزجاج في أندرويد
+<a href="https://github.com/abdullah4xx/Kinly">Kinly</a> — دردشة عائلية خاصة على الشبكة المحلية<br>
+<a href="https://github.com/abdullah4xx/Gitdesk">Gitdesk</a> — تلفون أندرويد كشاشة تانية بالـ USB
 </p>
 
 [كل المستودعات ↗](https://github.com/abdullah4xx?tab=repositories)
@@ -67,3 +67,7 @@ Kotlin وCompose لأندرويد، وTypeScript وPython لأدوات الوك�
 </p>
 
 <p align="center"><sub>مبنيّ على سبورة، ويُشحن من لينكس.</sub></p>
+
+## الترخيص
+
+هذا المشروع تحت [رخصة MIT](LICENSE).

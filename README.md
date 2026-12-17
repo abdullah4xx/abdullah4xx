@@ -36,8 +36,8 @@ A workflow in this repo redraws this card from my contribution calendar every ni
 
 - [computer-use-mcp](https://github.com/abdullah4xx/computer-use-mcp) — a desktop an agent can drive
 - [GlassTodo](https://github.com/abdullah4xx/GlassTodo) — an Android task list · [release](https://github.com/abdullah4xx/GlassTodo/releases/latest) · [page](https://abdullah4xx.github.io/GlassTodo/)
-- [Wird](https://github.com/abdullah4xx/Wird) — a tasbih counter for the home screen
-- [glass-ui](https://github.com/abdullah4xx/glass-ui) — an index of Android glass libraries
+- [Kinly](https://github.com/abdullah4xx/Kinly) — a private family chat over the local network
+- [Gitdesk](https://github.com/abdullah4xx/Gitdesk) — an Android phone as a USB second monitor
 
 [All repositories ↗](https://github.com/abdullah4xx?tab=repositories)
 
@@ -53,3 +53,7 @@ A workflow in this repo redraws this card from my contribution calendar every ni
 </p>
 
 <p align="center"><sub>Built on a chalkboard. Shipped from Linux.</sub></p>
+
+## License
+
+MIT. See [LICENSE](LICENSE).
