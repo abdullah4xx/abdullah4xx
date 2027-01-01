@@ -52,11 +52,15 @@ const languageColor: Record<string, string> = {
               <span class="repo-name" dir="ltr">
                 {repo.name}
               </span>
-              {repo.description && (
-                <span class="repo-desc" dir="auto">
-                  {repo.description}
-                </span>
-              )}
+              {(() => {
+                const localized = isArabic ? c.repos.descriptions[repo.name] : '';
+                const text = localized || repo.description;
+                return text ? (
+                  <span class="repo-desc" dir="auto">
+                    {text}
+                  </span>
+                ) : null;
+              })()}
             </span>
             <span class="repo-side">
               {repo.language && (
