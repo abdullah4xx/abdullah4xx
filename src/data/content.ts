@@ -90,6 +90,9 @@ export interface ReposCopy {
   countNoun: string;
   updated: string;
   all: string;
+  /** Arabic one-liners for the repositories pulled from GitHub at build time.
+   *  GitHub descriptions are English; this map keeps the Arabic page in Arabic. */
+  descriptions: Record<string, string>;
 }
 
 interface ProjectCopy {
@@ -409,6 +412,7 @@ export const content: Record<Locale, Content> = {
       countNoun: 'public repositories',
       updated: 'updated',
       all: 'All repositories',
+      descriptions: {},
     },
     play: {
       head: { number: '05', kicker: 'playground', title: 'Take a break' },
@@ -534,6 +538,31 @@ export const content: Record<Locale, Content> = {
       countNoun: 'مستودعًا عامًا',
       updated: 'آخر تحديث',
       all: 'كل المستودعات',
+      descriptions: {
+        "abdullah4xx.github.io": "موقع البورتفوليو، ويُبنى من مستودع abdullah4xx/abdullah4xx.",
+        "Audix": "مشغّل موسيقى خاص لأندرويد: مكتبة محلية، ومعرفة بالأجهزة عبر البلوتوث، وحماية لتلاوة القرآن، وأربعة أشكال.",
+        "live-app": "صفحة تعرض هاتفًا أو جهازًا لوحيًا حقيقيًا داخل إطار، يُشغَّل عند الطلب وتصلها نقراتك.",
+        "futurity": "اختم رسالة أو مقطعًا صوتيًا اليوم، ويُفتح في اليوم الذي تختاره.",
+        "Sawt": "مشغّل موسيقى خاص لأندرويد: مكتبة محلية، ومعرفة بالأجهزة عبر البلوتوث، وحماية لتلاوة القرآن، وخمسة أشكال.",
+        "chalk": "مساحة عمل خاصة مرسومة بالطباشير، تتحدّث فيها إلى الوكيل الذي يجيب عنك.",
+        "widget-lab": "استوديو ودجات لأندرويد من JSON: استيراد وتحقق وتخصيص وتثبيت ودجات متحركة من ملف واحد.",
+        "svgv": "عارض SVG لأندرويد بثيم داكن دائم، يعمل دون إنترنت: Kotlin وCompose وMaterial 3 وتخزين عبر SAF بلا أذونات.",
+        "openMD": "مساحة عمل للمستندات لأندرويد بالعربية والإنجليزية: قراءة Markdown وتحريره، والشيفرة، وPDF وEPUB.",
+        "profile2": "البورتفوليو الطباشيري: HTML وCSS وJavaScript مكتوبة يدويًا، مع three.js وGSAP.",
+        "cloudlink": "نقل الملفات بين لينكس وأندرويد على الشبكة المحلية: بلا إنترنت، ومشفّر من الطرفين.",
+        "Redget": "برنامج تنزيل للفيديو والصوت: واجهة PyQt6 لـ yt-dlp، مع تطبيق أندرويد.",
+        "Hirz": "خزنة مشفّرة للصور والفيديو والصوت والملفات على أندرويد.",
+        "Kinly": "دردشة عائلية خاصة على الشبكة المحلية، مشفّرة من الطرفين بلا إنترنت ولا خادم.",
+        "computer-use-mcp": "خادم MCP محلي يمنح الوكيل تحكّمًا كاملًا في سطح مكتب Hyprland/Wayland.",
+        "ember": "رفيق سطح مكتب متحرّك للينكس، بنافذة محادثة Gemini.",
+        "orbit": "متصفح بواجهة HTML/CSS، يعرضه Chromium.",
+        "Lumi": "متصفح خلفيات بواجهة ويب محلية وأدوات سطر أوامر.",
+        "theme-switch": "تبديل آمن لملفات Hyprland الكاملة.",
+        "Gitdesk": "تحويل أي جهاز أندرويد إلى شاشة ثانية للينكس عبر وصلة سلكية.",
+        "shulker-barrel": "مود لماينكرافت على Fabric: برميل يخزّن مثل صندوق الشلكر.",
+        "codxXNG": "محرّك بحث مبنيّ على SearXNG.",
+        "widget": "صفحة تقدّم مشروع DarkGlass Widgets.",
+      },
     },
     play: {
       head: { number: '05', kicker: 'الملعب', title: 'استراحة قصيرة' },
