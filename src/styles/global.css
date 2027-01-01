@@ -583,7 +583,7 @@ html[lang="ar"] .repos-note{font-size:.98rem;line-height:1.95}
 html[lang="ar"] .repo-lang,
 html[lang="ar"] .repo-date{font-family:var(--font-body);font-size:11px;letter-spacing:0;text-transform:none}
 html[lang="ar"] .repo-main{align-items:flex-start}
-html[lang="ar"] .repo-desc{font-size:.88rem;max-width:100%}
+html[lang="ar"] .repo-desc{font-size:.95rem;line-height:1.9;max-width:100%}
 html[lang="ar"] .repos-foot{font-family:var(--font-body);font-size:12px;letter-spacing:0;text-transform:none}
 html[lang="ar"] .repos-title{font-size:clamp(1.75rem,3.2vw,2.3rem);line-height:1.35}
 @media (max-width:900px){
