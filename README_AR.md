@@ -10,7 +10,7 @@
 
 أنا عبدالله، مطور متكامل من مصر أبلغ من العمر 18 عامًا. أبني تطبيقات وأدوات عملية باستخدام Agentic Coding لتسهيل المهام اليومية، وأشاركها آملًا أن تساعد من يواجه المشكلات نفسها. والمنهج بسيط: أُطلق، أستخدم، أُصلح، ثم أُطلق من جديد.
 
-<p><b><a href="https://abdullah4xx.github.io/abdullah4xx/ar/">البورتفوليو ↗</a></b> &nbsp;·&nbsp; <a href="https://github.com/abdullah4xx?tab=repositories">المستودعات</a> &nbsp;·&nbsp; <a href="mailto:abdullah684u@gmail.com">البريد</a></p>
+<p><b><a href="https://abdullah4xx.github.io/ar/">البورتفوليو ↗</a></b> &nbsp;·&nbsp; <a href="https://github.com/abdullah4xx?tab=repositories">المستودعات</a> &nbsp;·&nbsp; <a href="mailto:abdullah684u@gmail.com">البريد</a></p>
 
 </div>
 
@@ -45,10 +45,29 @@ Kotlin وCompose لأندرويد، وTypeScript وPython لأدوات الوك�
 ## &rlm;04 · المشروعات
 
 <p>
-<a href="https://github.com/abdullah4xx/computer-use-mcp">computer-use-mcp</a> — سطح مكتب يستطيع الوكيل تشغيله<br>
 <a href="https://github.com/abdullah4xx/GlassTodo">GlassTodo</a> — قائمة مهام لأندرويد · <a href="https://github.com/abdullah4xx/GlassTodo/releases/latest">أحدث إصدار</a> · <a href="https://abdullah4xx.github.io/GlassTodo/">الصفحة</a><br>
+<a href="https://github.com/abdullah4xx/Sawt">Sawt</a> — مشغل موسيقى خاص لأندرويد، بخمس أشكال<br>
+<a href="https://github.com/abdullah4xx/Audix">Audix</a> — نفس الفكرة، بأربعة أشكال<br>
 <a href="https://github.com/abdullah4xx/Kinly">Kinly</a> — دردشة عائلية خاصة على الشبكة المحلية<br>
-<a href="https://github.com/abdullah4xx/Gitdesk">Gitdesk</a> — تلفون أندرويد كشاشة تانية بالـ USB
+<a href="https://github.com/abdullah4xx/futurity">futurity</a> — رسالة تُفتح في اليوم الذي تختاره<br>
+<a href="https://github.com/abdullah4xx/Hirz">Hirz</a> — خزنة مشفّرة للصور والفيديو والملفات<br>
+<a href="https://github.com/abdullah4xx/openMD">openMD</a> — مساحة عمل للمستندات بالعربية والإنجليزية<br>
+<a href="https://github.com/abdullah4xx/svgv">svgv</a> — عارض SVG يعمل دون إنترنت<br>
+<a href="https://github.com/abdullah4xx/widget-lab">widget-lab</a> — من JSON إلى ودجات الشاشة الرئيسية<br>
+<a href="https://github.com/abdullah4xx/Gitdesk">Gitdesk</a> — تلفون أندرويد كشاشة تانية بالـ USB<br>
+<a href="https://github.com/abdullah4xx/computer-use-mcp">computer-use-mcp</a> — سطح مكتب يستطيع الوكيل تشغيله<br>
+<a href="https://github.com/abdullah4xx/cloudlink">cloudlink</a> — ملفات بين لينكس وأندرويد على الشبكة المحلية<br>
+<a href="https://github.com/abdullah4xx/Redget">Redget</a> — برنامج تنزيل للينكس وأندرويد<br>
+<a href="https://github.com/abdullah4xx/chalk">chalk</a> — مساحة مرسومة بالطباشير تتكلم فيها مع الوكيل<br>
+<a href="https://github.com/abdullah4xx/live-app">live-app</a> — تلفون حقيقي داخل إطار على صفحة<br>
+<a href="https://github.com/abdullah4xx/ember">ember</a> — رفيق سطح مكتب بنافذة Gemini<br>
+<a href="https://github.com/abdullah4xx/orbit">orbit</a> — متصفح صغير بواجهة HTML/CSS<br>
+<a href="https://github.com/abdullah4xx/Lumi">Lumi</a> — متصفح خلفيات<br>
+<a href="https://github.com/abdullah4xx/theme-switch">theme-switch</a> — تبديل ملفات Hyprland بأمان<br>
+<a href="https://github.com/abdullah4xx/shulker-barrel">shulker-barrel</a> — برميل في ماينكرافت يخزّن مثل صندوق الشلكر<br>
+<a href="https://github.com/abdullah4xx/codxXNG">codxXNG</a> — محرك بحث مبني على SearXNG<br>
+<a href="https://github.com/abdullah4xx/widget">widget</a> — صفحة تقدّم مشروع DarkGlass Widgets<br>
+<a href="https://github.com/abdullah4xx/profile2">profile2</a> — البورتفوليو الطباشيري، قبل هذا
 </p>
 
 [كل المستودعات ↗](https://github.com/abdullah4xx?tab=repositories)
